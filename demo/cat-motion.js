@@ -28,7 +28,7 @@ function leg(x, far) {
 
 /** Standing cat, facing right, viewBox 0 0 240 170. */
 function poseStand() {
-  return `<g id="pose-stand"><svg viewBox="0 0 240 170">
+  return `<svg id="pose-stand" viewBox="0 0 240 170">
     <g id="g-tail">
       <path class="cat-tail cat-outline" d="M52 128 C30 122 22 100 30 82
         C34 74 42 72 46 78 C40 92 46 108 62 114 Z"/>
@@ -57,12 +57,12 @@ function poseStand() {
       <ellipse class="cat-blush" cx="196" cy="66" rx="6" ry="4"/>
       <path id="tongue" fill="#e0708a" d="M196 72 q4 10 0 14 q-5 -4 0 -14 Z"/>
     </g>
-  </svg></g>`;
+  </svg>`;
 }
 
 /** Sitting cat, facing right (haunch down, chest up). */
 function poseSit() {
-  return `<g id="pose-sit"><svg viewBox="0 0 240 170">
+  return `<svg id="pose-sit" viewBox="0 0 240 170">
     <g id="g-tail-sit">
       <path class="cat-tail cat-outline" d="M196 142 C220 140 232 128 228
         116 C226 110 220 110 219 116 C221 124 212 132 194 134 Z"/>
@@ -88,7 +88,7 @@ function poseSit() {
       <path class="cat-whisker" d="M172 78 L192 74 M172 84 L192 86"/>
       <ellipse class="cat-blush" cx="174" cy="84" rx="6" ry="4"/>
     </g>
-  </svg></g>`;
+  </svg>`;
 }
 
 cat.innerHTML = poseStand() + poseSit();
