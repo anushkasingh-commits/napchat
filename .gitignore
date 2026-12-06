@@ -12,3 +12,7 @@ __pycache__/
 *.key
 .env
 local-config*.json
+
+# Screenshots and test output never belong in the repo
+/*.png
+/*.pdf
