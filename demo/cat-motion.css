@@ -138,7 +138,8 @@
   0%, 100% { transform: scaleY(0.2); opacity: 0; }
   50% { transform: scaleY(1); opacity: 1; }
 }
-#tongue { transform-box: fill-box; transform-origin: 50% 0%; }
+#tongue { transform-box: fill-box; transform-origin: 50% 0%;
+  opacity: 0; }
 
 /* ---- stretch: long body, tail up ------------------------------- */
 .st-stretch svg { animation: demo-stretch 2s ease-in-out; }
