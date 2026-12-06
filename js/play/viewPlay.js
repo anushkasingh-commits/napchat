@@ -8,7 +8,7 @@ import { noConfig } from "./noConfig.js";
 import { stageStyle } from "./stageStyle.js";
 
 /**
- * The play screen: the four character cards that groups tap.
+ * The play screen: the character cards that groups tap.
  * With `edit` ("Try it now") the look panel is shown as well.
  *
  * @param {boolean} edit - show the look panel

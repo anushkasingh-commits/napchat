@@ -17,7 +17,7 @@ The name: cats love naps, and napchat is about chats. The **h** in the logo is a
 
 ## How napchat works
 
-1. **Creator:** choose a method, write the role card and four character cards. The character cards become the instructions for the AI.
+1. **Creator:** choose a method, write the role card and your character cards (1 to 10). The character cards become the instructions for the AI.
 2. **Share:** export the setup as a file (or QR code) and load it on the workshop devices.
 3. **Play:** groups pick their character card, design a cat avatar and chat with the bot.
 4. **Reflect:** a simple evaluation shows what the chat was about. Chat, avatar and evaluation can be saved as an A4 PDF.

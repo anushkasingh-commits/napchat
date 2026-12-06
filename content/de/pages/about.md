@@ -17,7 +17,7 @@ Der Name: Katzen lieben Nickerchen (englisch „nap“), und in napchat wird gec
 
 ## So funktioniert napchat
 
-1. **Creator:** Methode wählen, Rollenkarte und vier Charakterkarten schreiben. Die Charakterkarten werden zu Anweisungen für die KI.
+1. **Creator:** Methode wählen, Rollenkarte und Charakterkarten (1 bis 10) schreiben. Die Charakterkarten werden zu Anweisungen für die KI.
 2. **Teilen:** Setup als Datei (oder QR-Code) exportieren und auf die Workshop-Geräte laden.
 3. **Spielen:** Gruppen wählen ihre Charakterkarte, gestalten einen Katzen-Avatar und chatten mit dem Bot.
 4. **Reflektieren:** Eine einfache Auswertung zeigt, worüber gesprochen wurde. Chat, Avatar und Auswertung lassen sich als A4-PDF speichern.

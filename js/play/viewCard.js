@@ -16,7 +16,7 @@ import { viewNotFound } from "../views/viewNotFound.js";
  * card and how to start the chat.
  * Round 2: copy & paste. Avatar and built-in chat follow in round 3.
  *
- * @param {string} id - card position "0"–"3"
+ * @param {string} id - card position, "0" = first card
  * @returns {{title: string, html: string, bind?: Function}}
  */
 export function viewCard(id) {
@@ -24,7 +24,7 @@ export function viewCard(id) {
   if (!config) return noConfig();
   const i = Number(id);
   const card = config.cards[i];
-  if (!card || !/^[0-3]$/.test(id)) return viewNotFound();
+  if (!card || !/^\d{1,2}$/.test(id)) return viewNotFound();
   const name = escapeHtml(card.name || t("play.cardN", { n: String(i + 1) }));
   const mode = AI_PRESETS.find((p) => p.id === config.ai.preset).mode;
   const role = config.role.name ? `<section class="panel role-card">

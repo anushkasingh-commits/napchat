@@ -17,7 +17,7 @@ export function readCreatorForm(form, current) {
     title: get("c-title"),
     method: get("c-method"),
     role: { name: get("c-role-name"), text: get("c-role-text") },
-    cards: [0, 1, 2, 3].map((i) => ({
+    cards: cardNumbers(form).map((i) => ({
       name: get(`c-card${i}-name`),
       description: get(`c-card${i}-desc`),
       color: get(`c-card${i}-color`),
@@ -37,4 +37,14 @@ export function readCreatorForm(form, current) {
     },
     look: current.look,
   });
+}
+
+/**
+ * Positions of all card forms in the creator, e.g. [0, 1, 2].
+ *
+ * @param {HTMLFormElement} form - the creator form
+ * @returns {number[]}
+ */
+function cardNumbers(form) {
+  return [...form.querySelectorAll(".card-fieldset")].map((_, i) => i);
 }

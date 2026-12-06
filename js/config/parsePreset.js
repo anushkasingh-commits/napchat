@@ -1,4 +1,5 @@
 import { parseFrontMatter } from "../markdown/parseFrontMatter.js";
+import { MAX_CARDS } from "./maxCards.js";
 
 /**
  * Read a preset (ready-made setup) from Markdown.
@@ -6,7 +7,7 @@ import { parseFrontMatter } from "../markdown/parseFrontMatter.js";
  * Layout of a preset file (see content/en/presets/):
  * - info block on top: title, method
  * - the first "## " section is the role card,
- *   the next four "## " sections are the character cards
+ *   every further "## " section is a character card (up to 10)
  * - each section starts with "key: value" lines (name, color,
  *   description), then free text; for cards the ```text block is the
  *   bot instruction, for the role card the free text is the card text
@@ -21,7 +22,7 @@ export function parsePreset(markdown) {
   return {
     title: meta.title, method: meta.method,
     role: { name: role.name, text: role.text },
-    cards: cards.slice(0, 4),
+    cards: cards.slice(0, MAX_CARDS),
   };
 }
 

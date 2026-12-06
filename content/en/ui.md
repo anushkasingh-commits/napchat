@@ -66,7 +66,7 @@ How this file works:
 - home.ctaCreator: Open the creator
 - home.stepsTitle: How a napchat workshop works
 - home.step.create.title: Create
-- home.step.create.text: In the creator you choose a method and write the role card and four character cards. They become the instructions for the chatbot.
+- home.step.create.text: In the creator you choose a method and write the role card and your character cards (1 to 10). They become the instructions for the chatbot.
 - home.step.share.title: Share
 - home.step.share.text: Export the setup as a file or QR code and load it on the workshop devices.
 - home.step.play.title: Play
@@ -112,7 +112,7 @@ How this file works:
 - creator.method.build-your-bot: Build your bot
 - creator.method.custom: My own cards
 - creator.loadPreset: Fill in the cards of this method
-- creator.confirmPreset: This replaces the role card and all four character cards. Continue?
+- creator.confirmPreset: This replaces the role card and all character cards. Continue?
 - creator.presetLoaded: The cards of the method are filled in.
 - creator.title: Title of the workshop (shown on the play screen)
 - creator.step2: Role card
@@ -120,8 +120,18 @@ How this file works:
 - creator.roleName: Name of the character
 - creator.roleText: Who is the character? What do they want to talk about?
 - creator.markdownHint: Simple formatting works: **bold**, *italic*, lists with "- ".
-- creator.step3: Four character cards
-- creator.step3Text: Each card is one bot. The groups see name, description and colour. The bot instruction goes to the AI.
+- creator.step3: Character cards
+- creator.step3Text: Each card is one bot. The groups see name, description and colour. The bot instruction goes to the AI. Start with one card and add more with + (up to 10).
+- creator.cardMenu: Your cards
+- creator.addCard: Add a card
+- creator.cardsFull: That's 10 cards – the maximum.
+- creator.prevCard: Back
+- creator.nextCard: Next
+- creator.cardOf: Card {n} of {total}
+- creator.removeCard: Remove this card
+- creator.confirmRemove: Remove card {n}? Its texts are deleted.
+- creator.cardAdded: Card {n} is added.
+- creator.cardRemoved: Card {n} is removed.
 - creator.cardN: Card {n}
 - creator.cardName: Name of the bot
 - creator.cardDesc: Short description (what the group sees)

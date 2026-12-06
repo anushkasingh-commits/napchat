@@ -23,7 +23,7 @@ Perspektiven.
 | Startseite, Tag/Nacht-Look, Wiesen-Katzen, Himmel mit Qualle | ✅ fertig |
 | Drei fertige Methoden (geprüft und korrigiert) | ✅ fertig |
 | Seiten: Über, Datenschutz, Barrierefreiheit, Credits | ✅ fertig |
-| Creator (Rollenkarte, 4 Charakterkarten, Einstellungen, Export, Link) | ✅ fertig |
+| Creator (Rollenkarte, 1–10 Charakterkarten, Einstellungen, Export, Link) | ✅ fertig |
 | Fertige Kartensets für die drei Methoden | ✅ fertig |
 | „Gleich testen“: Hintergrund, eigenes Bild, Kartenfarben | ✅ fertig |
 | Spielbildschirm für Gruppen, Copy & Paste der Bot-Anweisung | ✅ fertig |

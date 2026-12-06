@@ -7,12 +7,14 @@ import { fieldColors } from "./fieldColors.js";
  * the bot instruction (system prompt) that goes to the AI.
  *
  * @param {object} card - character card
- * @param {number} i - position 0–3
+ * @param {number} i - position (0 = first)
+ * @param {boolean} [hidden=false] - not the open card of the slide show
  * @returns {string} HTML
  */
-export function cardFieldset(card, i) {
+export function cardFieldset(card, i, hidden = false) {
   const n = i + 1;
-  return `<fieldset class="card-fieldset">
+  return `<fieldset class="card-fieldset" data-card="${i}"
+    ${hidden ? "hidden" : ""}>
     <legend>${t("creator.cardN", { n: String(n) })}</legend>
     ${fieldText({ id: `c-card${i}-name`, label: t("creator.cardName"),
       value: card.name, max: 40 })}

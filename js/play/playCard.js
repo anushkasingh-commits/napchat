@@ -8,7 +8,7 @@ import { cardFur } from "./cardFur.js";
  * One character card on the play screen: a big link that groups tap.
  *
  * @param {object} card - character card
- * @param {number} i - position 0–3
+ * @param {number} i - position (0 = first)
  * @returns {string} HTML of a list item
  */
 export function playCard(card, i) {

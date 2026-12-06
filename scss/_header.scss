@@ -31,8 +31,8 @@
   text-decoration: none;
 }
 
-// The "h" is a little cat (js/scene/drawLogoCat.js). Until the
-// drawing is there, a plain coloured "h" shows.
+// The "h" is a little cat, drawn right in index.html (no flash of
+// an old logo while the page loads).
 .logo-h {
   display: inline-block;
   color: var(--accent-2);

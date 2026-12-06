@@ -1,10 +1,7 @@
-import { CARD_COLORS } from "./cardColors.js";
-
-/** Default colours of the four cards. */
-const START_COLORS = ["pink", "sky", "mint", "lemon"];
+import { makeEmptyCard } from "./makeEmptyCard.js";
 
 /**
- * A fresh, empty workshop setup.
+ * A fresh, empty workshop setup, with one empty character card.
  *
  * This is the shape of every napchat config (version 1). Exported
  * files and links contain exactly these fields – never an API key.
@@ -17,10 +14,7 @@ export function makeEmptyConfig() {
     title: "",
     method: "custom",
     role: { name: "Taari", text: "" },
-    cards: START_COLORS.map((color) => ({
-      name: "", description: "", prompt: "",
-      color: CARD_COLORS.find((c) => c.id === color).id,
-    })),
+    cards: [makeEmptyCard(0)],
     settings: {
       timer: false, minutes: 5, evaluation: true, groupName: false,
       support: "",

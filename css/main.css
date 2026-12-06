@@ -418,6 +418,23 @@ html:not(.motion-paused) .icon-play {
   display: block;
   width: 100%;
   height: auto;
+  animation: jelly-float 6s ease-in-out infinite;
+  transform-origin: 50% 30%;
+}
+
+@keyframes jelly-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg) scale(1, 1);
+  }
+  25% {
+    transform: translateY(-5px) rotate(0deg) scale(0.96, 1.05);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg) scale(1, 1);
+  }
+  75% {
+    transform: translateY(-3px) rotate(0deg) scale(1.04, 0.96);
+  }
 }
 
 [data-theme="dark"] .jelly-link .jelly-svg {
@@ -590,20 +607,52 @@ html:not(.motion-paused) .icon-play {
 }
 
 .walker {
-  animation: walk var(--dur) linear infinite alternate;
+  transition-property: left;
+  transition-timing-function: ease-in-out;
 }
 
-@keyframes walk {
-  from {
-    left: 1%;
-  }
-  to {
-    left: calc(99% - 4.5rem);
-  }
+.walker.face-left .cat-svg {
+  transform: scaleX(-1);
 }
 
-.walker .cat-body {
+.walker.is-walking .cat-body {
   animation: waddle 0.9s ease-in-out infinite;
+}
+
+.walker.is-sprinting .cat-body {
+  animation-duration: 0.35s;
+}
+
+.walker.idle-hop .cat-body {
+  animation: jump 0.8s ease-out;
+}
+
+.walker.idle-stretch .cat-body {
+  animation: stretch 1.4s ease-in-out;
+}
+
+.walker.idle-roll .cat-body {
+  animation: spin 1.2s ease-in-out;
+}
+
+.walker.idle-wiggle .cat-body {
+  animation: wiggle 0.3s ease-in-out 4;
+}
+
+.walker.idle-look .cat-body {
+  animation: look 1.6s ease-in-out;
+}
+
+@keyframes look {
+  0%, 100% {
+    transform: rotate(0);
+  }
+  30% {
+    transform: rotate(-9deg);
+  }
+  70% {
+    transform: rotate(9deg);
+  }
 }
 
 @keyframes waddle {
@@ -650,19 +699,19 @@ html:not(.motion-paused) .icon-play {
   white-space: nowrap;
 }
 
-.act-jump .cat-body {
+.cat-btn.is-busy.act-jump .cat-body {
   animation: jump 0.8s ease-out 2;
 }
 
-.act-spin .cat-body {
+.cat-btn.is-busy.act-spin .cat-body {
   animation: spin 1s ease-in-out;
 }
 
-.act-wiggle .cat-body {
+.cat-btn.is-busy.act-wiggle .cat-body {
   animation: wiggle 0.3s ease-in-out 5;
 }
 
-.act-blink .cat-body {
+.cat-btn.is-busy.act-blink .cat-body {
   animation: stretch 1.2s ease-in-out;
 }
 
@@ -1031,7 +1080,7 @@ html:not(.motion-paused) .icon-play {
   margin: 1rem 0;
 }
 
-.field > label,
+.field > label:not(.swatch, .radio),
 .field > legend {
   display: block;
   font-weight: 700;
@@ -1113,11 +1162,12 @@ fieldset.field {
 
 .swatch,
 .radio {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
   min-height: 2.75rem;
-  padding: 0.35rem 0.8rem;
+  padding: 0.35rem 0.9rem;
   border: 2px solid var(--border);
   border-radius: 999px;
   cursor: pointer;
@@ -1125,22 +1175,52 @@ fieldset.field {
 
 .swatch input,
 .radio input {
-  width: 1.1rem;
-  height: 1.1rem;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   margin: 0;
-  accent-color: var(--accent);
+  opacity: 0;
+  cursor: pointer;
 }
 
-.swatch:has(input:checked),
-.radio:has(input:checked) {
+.swatch:hover,
+.radio:hover {
   border-color: var(--accent);
-  font-weight: 700;
 }
 
 .swatch:has(input:focus-visible),
 .radio:has(input:focus-visible) {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--focus-halo);
+}
+
+.chip-check {
+  display: none;
+  font-weight: 800;
+}
+
+.radio:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.radio:has(input:checked) .chip-check {
+  display: inline;
+}
+
+.swatch:has(input:checked) {
+  border-color: var(--line);
+  background: var(--swatch);
+  color: #1f1b2e;
+  font-weight: 700;
+}
+
+.swatch:has(input:checked) .chip-check {
+  display: inline;
 }
 
 .swatch-dot {
@@ -1148,9 +1228,9 @@ fieldset.field {
   flex-shrink: 0;
   width: 1.4rem;
   height: 1.4rem;
-  margin-right: 0.15rem;
   border: 2px solid var(--line);
   border-radius: 50%;
+  background: var(--swatch);
 }
 
 .button-row {
@@ -1199,6 +1279,100 @@ fieldset.field {
 .status {
   min-height: 1.5em;
   font-weight: 700;
+}
+
+.card-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.card-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  max-width: 14rem;
+  padding: 0.3rem 0.9rem 0.3rem 0.35rem;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.card-tab:hover {
+  border-color: var(--accent);
+}
+
+.card-tab[aria-pressed="true"] {
+  border-color: var(--line);
+  background: var(--swatch);
+  color: #1f1b2e;
+  font-weight: 700;
+}
+
+.card-tab-nr {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--swatch);
+  color: #1f1b2e;
+  font-weight: 800;
+}
+
+.card-tab-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-tab--add {
+  justify-content: center;
+  min-width: 2.75rem;
+  padding: 0.3rem 0.8rem;
+  border-style: dashed;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.card-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card-pager .button--danger {
+  margin-left: auto;
+}
+
+.card-count {
+  font-weight: 700;
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.card-fieldset:not([hidden]) {
+  animation: card-in 0.25s ease-out;
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateX(1rem);
+  }
 }
 
 .stage {

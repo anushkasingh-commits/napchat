@@ -2,6 +2,7 @@ import { MEADOW_CATS } from "./meadowCats.js";
 import { catButton } from "./catButton.js";
 import { catAction } from "./catAction.js";
 import { drawMeadow } from "./drawMeadow.js";
+import { startWandering } from "./startWandering.js";
 
 /** Sleepy "zzz" next to each night cat (decoration only). */
 const ZZZ = '<span class="cat-zzz" aria-hidden="true">z<i>z</i><b>z</b>' +
@@ -10,7 +11,8 @@ const ZZZ = '<span class="cat-zzz" aria-hidden="true">z<i>z</i><b>z</b>' +
 /**
  * Fill the meadow in the footer with cats.
  *
- * Day: the cats stroll back and forth. Night: they sleep and cuddle.
+ * Day: the cats wander around at random (startWandering).
+ * Night: they sleep and cuddle.
  * Both sets exist; CSS shows the one that fits the theme, so hidden
  * cats cannot be reached by keyboard either.
  * Call again after a language change (cat names in labels).
@@ -21,8 +23,7 @@ export function buildMeadow() {
   const hills = document.getElementById("meadow-hills");
   if (hills && !hills.firstChild) hills.innerHTML = drawMeadow();
   const day = MEADOW_CATS.map((cat) =>
-    `<div class="walker day-only" style="--dur:${cat.dur}s;` +
-    `animation-delay:-${cat.dur * cat.start / 100}s">` +
+    `<div class="walker day-only" style="left:${2 + cat.start * 0.84}%">` +
     `${catButton(cat, false)}</div>`).join("");
   const night = MEADOW_CATS.map((cat) =>
     `<div class="sleeper night-only" style="left:${cat.night.left}%">` +
@@ -33,4 +34,5 @@ export function buildMeadow() {
   for (const button of meadow.querySelectorAll(".cat-btn")) {
     button.addEventListener("click", () => catAction(button));
   }
+  startWandering();
 }

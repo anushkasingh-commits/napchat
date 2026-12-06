@@ -12,6 +12,8 @@ import { exportConfig } from "./exportConfig.js";
 import { importConfig } from "./importConfig.js";
 import { shareLink } from "./shareLink.js";
 import { renderRoute } from "../router/renderRoute.js";
+import { bindCards } from "./bindCards.js";
+import { creatorState } from "./creatorState.js";
 
 /**
  * Make the creator work: save on every change, and the buttons for
@@ -38,6 +40,7 @@ export function bindCreator() {
     save();
   });
   form.addEventListener("click", (event) => onAction(event, form, save));
+  bindCards(form, () => renderRoute({ force: true, focus: false }));
   form.querySelector('[data-action="import"]')
     .addEventListener("change", (event) => onImport(event.target));
 }
@@ -56,6 +59,7 @@ async function onAction(event, form, save) {
     const id = form["c-method"].value;
     saveConfig(id === "custom" ? makeEmptyConfig() :
       (await loadPreset(id)) || makeEmptyConfig());
+    creatorState.card = 0;
     await renderRoute({ force: true, focus: false });
     showStatus(t("creator.presetLoaded"));
   } else if (action === "export") {

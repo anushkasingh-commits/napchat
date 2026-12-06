@@ -68,8 +68,9 @@
   transform: rotate(-20deg);
 }
 
-// The jellyqda jellyfish is a real link. It stands still (no
-// animation) and glows at night.
+// The jellyqda jellyfish is a real link. The link box stays where it
+// is (easy to hit); only the drawing floats inside it, slowly and
+// softly, like swimming. Glows at night. Pause button stops it.
 .jelly-link {
   position: absolute;
   z-index: 2;
@@ -84,7 +85,16 @@
     display: block;
     width: 100%;
     height: auto;
+    animation: jelly-float 6s ease-in-out infinite;
+    transform-origin: 50% 30%;
   }
+}
+
+@keyframes jelly-float {
+  0%, 100% { transform: translateY(0) rotate(-3deg) scale(1, 1); }
+  25% { transform: translateY(-5px) rotate(0deg) scale(0.96, 1.05); }
+  50% { transform: translateY(-8px) rotate(3deg) scale(1, 1); }
+  75% { transform: translateY(-3px) rotate(0deg) scale(1.04, 0.96); }
 }
 
 [data-theme="dark"] .jelly-link .jelly-svg {

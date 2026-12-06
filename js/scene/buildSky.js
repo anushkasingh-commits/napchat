@@ -1,7 +1,5 @@
 import { drawCloud } from "./drawCloud.js";
-import { drawJelly } from "./drawJelly.js";
 import { makeStars } from "./makeStars.js";
-import { drawLogoCat } from "./drawLogoCat.js";
 
 /**
  * Clouds for the day sky: [top in %, seconds per trip, size].
@@ -12,11 +10,11 @@ const CLOUDS = [
 ];
 
 /**
- * Fill the decorative sky behind the header (and draw the logo cat).
+ * Fill the decorative sky behind the header.
  *
  * Day: drifting clouds. Night: stars and a moon.
- * The jellyqda jellyfish is a link in index.html (a link must not sit
- * inside hidden decoration); here it only gets its drawing.
+ * The logo cat and the jellyqda jellyfish are drawn right in
+ * index.html, so they show at once, even before JavaScript runs.
  * Everything here is aria-hidden: it is decoration only.
  */
 export function buildSky() {
@@ -29,11 +27,4 @@ export function buildSky() {
   sky.innerHTML = clouds +
     `<div class="stars night-only">${makeStars(46)}</div>` +
     `<div class="moon night-only"></div>`;
-  // The "h" of the logo becomes the little cat.
-  const h = document.querySelector(".logo-h");
-  if (h) {
-    h.innerHTML = drawLogoCat() + '<span class="visually-hidden">h</span>';
-  }
-  const link = document.querySelector(".jelly-link");
-  if (link) link.innerHTML = drawJelly("jq-sky");
 }

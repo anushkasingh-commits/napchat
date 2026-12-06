@@ -1,4 +1,5 @@
-import { makeEmptyConfig } from "./makeEmptyConfig.js";
+import { makeEmptyCard } from "./makeEmptyCard.js";
+import { MAX_CARDS } from "./maxCards.js";
 import { CARD_COLORS } from "./cardColors.js";
 import { BACKGROUNDS } from "./backgrounds.js";
 import { AI_PRESETS } from "./aiPresets.js";
@@ -18,22 +19,24 @@ import { cleanUrl } from "./cleanUrl.js";
  * @returns {object} a clean config (empty config if input is useless)
  */
 export function validateConfig(input) {
-  const base = makeEmptyConfig();
   const raw = input && typeof input === "object" ? input : {};
   const role = raw.role || {};
   const set = raw.settings || {};
   const ai = raw.ai || {};
   const look = raw.look || {};
   const colors = CARD_COLORS.map((c) => c.id);
-  const cards = Array.isArray(raw.cards) ? raw.cards : [];
+  const list = Array.isArray(raw.cards) ? raw.cards : [];
+  // 1 to MAX_CARDS cards; anything that is not an object counts as empty
+  const cards = list.length ? list.slice(0, MAX_CARDS) : [{}];
   return {
     napchat: 1,
     title: cleanText(raw.title, 120),
     method: cleanText(raw.method, 40) || "custom",
     role: { name: cleanText(role.name, 40), text: cleanText(role.text,
       4000) },
-    cards: base.cards.map((empty, i) => {
-      const card = cards[i] || {};
+    cards: cards.map((item, i) => {
+      const card = item && typeof item === "object" ? item : {};
+      const empty = makeEmptyCard(i);
       return {
         name: cleanText(card.name, 40),
         description: cleanText(card.description, 400),

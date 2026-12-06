@@ -66,7 +66,7 @@ So funktioniert diese Datei:
 - home.ctaCreator: Creator öffnen
 - home.stepsTitle: So läuft ein napchat-Workshop
 - home.step.create.title: Erstellen
-- home.step.create.text: Im Creator wählst du eine Methode und schreibst die Rollenkarte und vier Charakterkarten. Daraus werden die Anweisungen für den Chatbot.
+- home.step.create.text: Im Creator wählst du eine Methode und schreibst die Rollenkarte und deine Charakterkarten (1 bis 10). Daraus werden die Anweisungen für den Chatbot.
 - home.step.share.title: Teilen
 - home.step.share.text: Exportiere das Setup als Datei oder QR-Code und lade es auf die Workshop-Geräte.
 - home.step.play.title: Spielen
@@ -112,7 +112,7 @@ So funktioniert diese Datei:
 - creator.method.build-your-bot: Bau deinen Bot
 - creator.method.custom: Eigene Karten
 - creator.loadPreset: Karten dieser Methode einfüllen
-- creator.confirmPreset: Das ersetzt die Rollenkarte und alle vier Charakterkarten. Weiter?
+- creator.confirmPreset: Das ersetzt die Rollenkarte und alle Charakterkarten. Weiter?
 - creator.presetLoaded: Die Karten der Methode sind eingefüllt.
 - creator.title: Titel des Workshops (steht auf dem Spielbildschirm)
 - creator.step2: Rollenkarte
@@ -120,8 +120,18 @@ So funktioniert diese Datei:
 - creator.roleName: Name der Figur
 - creator.roleText: Wer ist die Figur? Worüber will sie sprechen?
 - creator.markdownHint: Einfache Formatierung geht: **fett**, *kursiv*, Listen mit „- “.
-- creator.step3: Vier Charakterkarten
-- creator.step3Text: Jede Karte ist ein Bot. Die Gruppen sehen Name, Beschreibung und Farbe. Die Bot-Anweisung geht an die KI.
+- creator.step3: Charakterkarten
+- creator.step3Text: Jede Karte ist ein Bot. Die Gruppen sehen Name, Beschreibung und Farbe. Die Bot-Anweisung geht an die KI. Starte mit einer Karte und füge mit + weitere hinzu (bis zu 10).
+- creator.cardMenu: Deine Karten
+- creator.addCard: Karte hinzufügen
+- creator.cardsFull: Das sind 10 Karten – mehr gehen nicht.
+- creator.prevCard: Zurück
+- creator.nextCard: Weiter
+- creator.cardOf: Karte {n} von {total}
+- creator.removeCard: Diese Karte entfernen
+- creator.confirmRemove: Karte {n} entfernen? Ihre Texte werden gelöscht.
+- creator.cardAdded: Karte {n} ist hinzugefügt.
+- creator.cardRemoved: Karte {n} ist entfernt.
 - creator.cardN: Karte {n}
 - creator.cardName: Name des Bots
 - creator.cardDesc: Kurze Beschreibung (das sieht die Gruppe)
