@@ -147,7 +147,7 @@ How this file works:
 - creator.groupName: Groups may enter a group name (title of the PDF)
 - creator.support: Support services in your region
 - creator.supportHint: e.g. a counselling hotline. All bots can point to these real offers.
-- creator.laterRounds: Avatar timer, evaluation and group name are used from round 3 on. You can set them already.
+- creator.laterRounds: Evaluation and group name are used from round 4 on (PDF). You can set them already.
 - creator.step5: AI connection
 - creator.step5Text: How do the bots talk? Copy & paste works right away. Help with choosing:
 - creator.aiGuide: Which AI?
@@ -229,7 +229,6 @@ How this file works:
 - play.back: All cards
 - play.roleTitle: Your role: {name}
 - play.chatTitle: Start the chat
-- play.chatSoon: The built-in chat comes in round 3. For now, use copy & paste.
 - play.copyStep1: Copy the bot instruction with the button below.
 - play.copyStep2: Open a chat app and paste it as your first message.
 - play.copyStep3: Then chat with the bot – as {name}, with fictional data only.
@@ -245,3 +244,114 @@ How this file works:
 - load.failedTitle: This link does not work
 - load.failedText: The setup in the link is broken or incomplete. Ask for a new link or a setup file.
 - load.toPlay: To the play screen
+
+## Avatar builder
+
+- avatar.title: Design your cat
+- avatar.text: How does your bot look? Choose fur, pattern and face, and put extras on the cat.
+- avatar.furTitle: Fur
+- avatar.fur.cream: Cream
+- avatar.fur.grey: Grey
+- avatar.fur.ginger: Ginger
+- avatar.fur.dusk: Dusk
+- avatar.fur.cocoa: Cocoa
+- avatar.fur.pink: Pink
+- avatar.fur.mint: Mint
+- avatar.fur.sky: Sky
+- avatar.patternTitle: Pattern
+- avatar.pattern.none: None
+- avatar.pattern.spots: Spots
+- avatar.pattern.stripes: Stripes
+- avatar.pattern.socks: White paws
+- avatar.pattern.patch: White belly
+- avatar.eyesTitle: Eyes
+- avatar.eyes.dark: Dark
+- avatar.eyes.green: Green
+- avatar.eyes.blue: Blue
+- avatar.eyes.amber: Amber
+- avatar.eyes.violet: Violet
+- avatar.noseTitle: Nose
+- avatar.nose.pink: Pink
+- avatar.nose.rose: Rose
+- avatar.nose.brown: Brown
+- avatar.nose.dark: Dark
+- avatar.moodTitle: Face
+- avatar.mood.happy: Happy
+- avatar.mood.open: Curious
+- avatar.mood.surprised: Surprised
+- avatar.mood.sad: Sad
+- avatar.mood.sleep: Sleepy
+- avatar.addTitle: Extras
+- avatar.addHint: Tap an extra to put it on the cat. Then drag it – or move it with the buttons.
+- avatar.item.tophat: Top hat
+- avatar.item.beanie: Beanie
+- avatar.item.crown: Crown
+- avatar.item.bow: Bow
+- avatar.item.flower: Flower
+- avatar.item.glasses: Glasses
+- avatar.item.heartglasses: Heart glasses
+- avatar.item.hearingaid: Hearing aid
+- avatar.item.scarf: Scarf
+- avatar.item.necklace: Necklace
+- avatar.item.tshirt: T-shirt
+- avatar.item.backpack: Backpack
+- avatar.item.jelly: Jellyfish
+- avatar.item.pridepin: Pride pin
+- avatar.item.transpin: Trans pin
+- avatar.item.nbpin: Non-binary pin
+- avatar.item.star: Star
+- avatar.onCat: On your cat
+- avatar.none: No extras yet.
+- avatar.keys: Choose an extra, then: arrow keys move it (with Shift: further), + and − change the size, Delete removes it.
+- avatar.controls: Move the chosen extra
+- avatar.left: Move left
+- avatar.right: Move right
+- avatar.up: Move up
+- avatar.down: Move down
+- avatar.bigger: Bigger
+- avatar.smaller: Smaller
+- avatar.remove: Remove
+- avatar.added: {item} is on the cat.
+- avatar.removed: {item} is removed.
+- avatar.done: Done – on to the chat
+- avatar.label: Avatar of {name}
+
+## Timer
+
+- timer.start: Start timer
+- timer.pause: Pause
+- timer.plus: +1 minute
+- timer.oneLeft: One minute left.
+- timer.done: Time is up – on to the chat!
+
+## Chat
+
+- chat.title: Chat with {name}
+- chat.youAre: You chat as {name}. Only use made-up details.
+- chat.you: You
+- chat.thinking: {name} is thinking …
+- chat.log: Chat messages
+- chat.input: Your message (as {name})
+- chat.inputHint: Enter sends. Shift + Enter makes a new line.
+- chat.send: Send
+- chat.key: API key
+- chat.keyHint: Stays only in this browser tab. It is never saved in the setup or exported.
+- chat.keySaved: Key is set for this tab
+- chat.keyStored: The key is set for this tab.
+- chat.keyCleared: The key is removed.
+- chat.export: Save chat (Markdown)
+- chat.exportAvatar: Save avatar (SVG)
+- chat.exported: The file is downloaded.
+- chat.editAvatar: Change the avatar
+- chat.clear: Clear chat
+- chat.confirmClear: Delete this chat? It cannot be brought back.
+- chat.cleared: The chat is deleted.
+- chat.error.noaddress: No AI address is set. Add it in the creator, step 5.
+- chat.error.network: The AI could not be reached. Is it running? For local models: is CORS allowed? See "Which AI?".
+- chat.error.auth: The AI said no: the API key is missing or wrong.
+- chat.error.model: The AI did not find this address or model. Check address and model name in the creator.
+- chat.error.limit: Too many messages at once, or the spending limit is reached. Wait a moment and try again.
+- chat.error.server: The AI had a problem. Try again in a moment.
+- chat.error.empty: The AI sent an empty answer. Try again.
+- mood.words.sad: sorry, sad, hurt, unfortunately, difficult, miss you, lonely, alone, cry, painful
+- mood.words.surprised: wow, really?, amazing, incredible, whoa, oh!

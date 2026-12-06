@@ -1,0 +1,282 @@
+// ---------------------------------------------------------------
+// Avatar builder and chat.
+// ---------------------------------------------------------------
+
+// Parts of the avatar drawing
+.av-line {
+  stroke: var(--line);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.av-shade { fill: var(--fur-shade); }
+.av-light { fill: #fffaf0; }
+
+.av-selected {
+  fill: none;
+  stroke: var(--accent-2);
+  stroke-width: 3;
+  stroke-dasharray: 6 5;
+}
+
+.studio-stage .av-item {
+  cursor: grab;
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: minmax(14rem, 22rem) 1fr;
+  gap: 1.5rem;
+  align-items: start;
+
+  // Block layout on small screens, so the cat can stay sticky
+  @media (max-width: 52rem) {
+    display: block;
+  }
+}
+
+// The cat stays in view while the choices scroll
+.studio-stage {
+  position: sticky;
+  top: 1rem;
+  padding: 1rem;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: radial-gradient(circle at 50% 40%, #ffffff, #f3eefc);
+  touch-action: none;
+
+  svg {
+    width: 100%;
+    max-width: 22rem;
+    margin: 0 auto;
+  }
+
+  // On small screens the cat stays small at the top while choosing
+  @media (max-width: 52rem) {
+    z-index: 3;
+    top: 0.5rem;
+    width: 11rem;
+    margin: 0 auto;
+    padding: 0.4rem;
+  }
+}
+
+.studio-tools h3 {
+  margin: 1.25rem 0 0.25rem;
+}
+
+.item-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.item-add {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  min-height: 2.75rem;
+  padding: 0.4rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-small);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+
+  svg {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  &:hover {
+    border-color: var(--accent);
+  }
+}
+
+.item-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item-chosen {
+  min-height: 2.75rem;
+  padding: 0.3rem 0.8rem;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+
+  &[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+    font-weight: 700;
+  }
+}
+
+.item-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0;
+
+  .item-ctl:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+// Timer
+.timer {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.5rem 0 1rem;
+  padding: 0.5rem 0.9rem;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+
+  &.is-done {
+    border-color: var(--accent-2);
+  }
+}
+
+.timer-time {
+  min-width: 3.5rem;
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+// Role card, folded away while designing and chatting
+.role-card > summary {
+  cursor: pointer;
+
+  h2 {
+    display: inline;
+    margin: 0;
+    font-size: 1.25rem;
+  }
+}
+
+// Chat
+.chat-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  h2 {
+    margin: 0;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+  }
+}
+
+.chat-avatar {
+  flex-shrink: 0;
+  width: 7rem;
+
+  svg {
+    transition: transform 0.3s ease;
+  }
+}
+
+.chat-thinking {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.chat-log {
+  min-height: 8rem;
+  max-height: 28rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  overflow-y: auto;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.chat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.msg {
+  max-width: 85%;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius);
+}
+
+.msg--user {
+  align-self: flex-end;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-bottom-right-radius: 0.2rem;
+}
+
+.msg--bot {
+  align-self: flex-start;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border-bottom-left-radius: 0.2rem;
+}
+
+.msg-who {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.msg-text {
+  margin: 0.15rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.chat-form {
+  display: grid;
+  gap: 0.35rem;
+
+  label {
+    font-weight: 700;
+  }
+
+  textarea {
+    padding: 0.5rem 0.75rem;
+    border: 2px solid var(--muted);
+    border-radius: var(--radius-small);
+    background: var(--field-bg);
+    color: var(--text);
+    font: inherit;
+  }
+
+  .button {
+    justify-self: start;
+  }
+}
+
+// The sticky cat must not hide the focused control (WCAG 2.4.11):
+// keyboard scrolling keeps focused things below it.
+@media (max-width: 52rem) {
+  html:has(.studio-stage) {
+    scroll-padding-top: 13rem;
+  }
+}

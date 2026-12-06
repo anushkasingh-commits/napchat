@@ -3,6 +3,9 @@ import { escapeHtml } from "../markdown/escapeHtml.js";
 import { drawCat } from "../cat/drawCat.js";
 import { cardColor } from "./cardColor.js";
 import { cardFur } from "./cardFur.js";
+import { hasAvatar } from "../avatar/hasAvatar.js";
+import { loadAvatar } from "../avatar/loadAvatar.js";
+import { drawAvatar } from "../avatar/drawAvatar.js";
 
 /**
  * One character card on the play screen: a big link that groups tap.
@@ -16,7 +19,8 @@ export function playCard(card, i) {
   return `<li class="play-card" data-card="${i}"
     style="--card-bg:${cardColor(card.color)}">
     <span class="play-card-cat ${cardFur(i)}">
-      ${drawCat({ pose: "sit", mood: "happy" })}</span>
+      ${hasAvatar(i) ? drawAvatar(loadAvatar(i), { id: `card${i}` })
+        : drawCat({ pose: "sit", mood: "happy" })}</span>
     <h2><a href="#/play/${i}">${name}</a></h2>
     <p>${escapeHtml(card.description)}</p>
   </li>`;

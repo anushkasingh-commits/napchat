@@ -25,6 +25,17 @@ Ein Setup, das du **als Link teilst**, steckt im Teil der Adresse nach `#`. Dies
 
 Diese Einträge sind für Funktionen, die du selbst wählst, unbedingt nötig. Dafür braucht es kein Einwilligungs-Banner, und niemand kann dich damit verfolgen.
 
+### Nur für diesen Browser-Tab
+
+Avatare und Chats liegen im `sessionStorage`. Wer den Tab schließt, löscht sie.
+
+| Schlüssel | Was es ist |
+| --- | --- |
+| `napchat.avatar.<n>` | die Katze, die eine Gruppe für Karte n gestaltet hat |
+| `napchat.chat.<n>` | der Chat zu Karte n |
+| `napchat.step.<n>` | ob Karte n bei „Avatar“ oder „Chat“ ist |
+| `napchat.apikey` | der API-Schlüssel, falls eingegeben – wird nie exportiert |
+
 ## Hosting
 
 napchat liegt auf **GitHub Pages**. Wenn du die Seite öffnest, bekommt GitHub technische Daten wie deine IP-Adresse – wie bei jeder Website. napchat hat auf diese Daten keinen Zugriff. Details: [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
@@ -37,6 +48,8 @@ napchat liegt auf **GitHub Pages**. Wenn du die Seite öffnest, bekommt GitHub t
 
 - Mit einem **lokalen Modell** (z. B. Ollama auf dem Workshop-Laptop) bleibt der Chat im Raum.
 - Mit einem **Online-Anbieter** (z. B. Mistral AI) geht der Chat an diese Firma. Es gilt deren Datenschutzerklärung.
-- Der **API-Schlüssel** kommt nie in exportierte Dateien.
+- napchat hat **keinen eigenen Server**: Der Browser spricht direkt mit der KI.
+- Der **API-Schlüssel** bleibt im Browser-Tab und kommt nie in exportierte Dateien oder Links.
+- Gespeicherte Chats (Markdown) und Avatare (SVG) landen als Download auf deinem Gerät – nichts wird hochgeladen.
 
 Die Seite [Welche KI?](#/page/ai-guide) zeigt datenschutzfreundliche Möglichkeiten, von stark bis schwach. In allen Methoden chatten alle als fiktive Figur – **bitte nie echte persönliche Daten eintippen.**

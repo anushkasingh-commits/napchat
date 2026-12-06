@@ -46,7 +46,7 @@ export function validateConfig(input) {
     }),
     settings: {
       timer: set.timer === true,
-      minutes: clampNumber(set.minutes, 1, 30, 5),
+      minutes: Math.round(clampNumber(set.minutes, 1, 30, 5)),
       evaluation: set.evaluation !== false,
       groupName: set.groupName === true,
       support: cleanText(set.support, 1000),

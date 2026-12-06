@@ -6,7 +6,7 @@ title: Which AI?
 
 In the [creator](#/creator) you choose how the bots talk. This page helps you decide – with privacy in mind.
 
-**Right now (round 2)** napchat works with **copy & paste**: each group copies the bot instruction of its card into a chat app. The built-in chat with local models and EU providers follows in round 3. You can already choose and save the connection in the creator.
+**Two ways:** the **built-in chat** talks directly to a local model or a provider you choose in the creator (step 5). Or **copy & paste**: each group copies the bot instruction of its card into a chat app.
 
 ## From strongest to weakest privacy
 

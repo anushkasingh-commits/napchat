@@ -1,0 +1,61 @@
+import { t } from "../i18n/t.js";
+import { escapeHtml } from "../markdown/escapeHtml.js";
+import { AI_PRESETS } from "../config/aiPresets.js";
+import { drawAvatar } from "../avatar/drawAvatar.js";
+import { getApiKey } from "./getApiKey.js";
+import { renderMessage } from "./renderMessage.js";
+
+/**
+ * The built-in chat: the avatar (it reacts), the messages, the input.
+ *
+ * @param {object} config - setup
+ * @param {object[]} messages - chat so far
+ * @param {object} avatar - the group's avatar
+ * @param {{user: string, bot: string}} names - who is who
+ * @returns {string} HTML
+ */
+export function chatPanel(config, messages, avatar, names) {
+  const preset = AI_PRESETS.find((p) => p.id === config.ai.preset);
+  const last = [...messages].reverse().find((m) => m.mood);
+  const key = preset.mode === "api" ? `<div class="field">
+      <label for="chat-key">${t("chat.key")}</label>
+      <p class="field-hint" id="chat-key-hint">${t("chat.keyHint")}</p>
+      <input id="chat-key" type="password" autocomplete="off"
+        aria-describedby="chat-key-hint"
+        placeholder="${getApiKey() ? t("chat.keySaved") : ""}"></div>`
+    : "";
+  const user = escapeHtml(names.user);
+  return `<section class="panel chat" aria-labelledby="chat-title">
+    <div class="chat-head">
+      <div class="chat-avatar" id="chat-avatar">${drawAvatar(avatar,
+        { id: "chat", mood: last?.mood })}</div>
+      <div><h2 id="chat-title">${t("chat.title",
+        { name: escapeHtml(names.bot) })}</h2>
+        <p>${t("chat.youAre", { name: user })}</p>
+        <p class="chat-thinking" id="chat-thinking" hidden>
+          ${t("chat.thinking", { name: escapeHtml(names.bot) })}</p></div>
+    </div>
+    ${key}
+    <div class="chat-log" id="chat-log" role="log" tabindex="0"
+      aria-label="${t("chat.log")}"><ol class="chat-list">${messages
+        .map((m) => renderMessage(m, names)).join("")}</ol></div>
+    <form id="chat-form" class="chat-form">
+      <label for="chat-input">${t("chat.input", { name: user })}</label>
+      <textarea id="chat-input" rows="3" maxlength="2000"
+        aria-describedby="chat-input-hint"></textarea>
+      <p class="field-hint" id="chat-input-hint">${t("chat.inputHint")}</p>
+      <button type="submit" class="button">${t("chat.send")}</button>
+    </form>
+    <p id="creator-status" class="status" role="status"></p>
+    <div class="button-row">
+      <button type="button" class="button button--ghost"
+        data-chat="export">${t("chat.export")}</button>
+      <button type="button" class="button button--ghost"
+        data-chat="avatar">${t("chat.exportAvatar")}</button>
+      <button type="button" class="button button--ghost"
+        data-step="avatar">${t("chat.editAvatar")}</button>
+      <button type="button" class="button button--danger"
+        data-chat="clear">${t("chat.clear")}</button>
+    </div>
+  </section>`;
+}

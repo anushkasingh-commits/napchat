@@ -15,7 +15,7 @@ With a focus on diversity and queer-friendly perspectives.
   EU providers like Mistral AI as an option
 - 📦 export and import of every workshop setup
 
-## Status: round 2
+## Status: round 3
 
 | Part | Status |
 | --- | --- |
@@ -27,8 +27,10 @@ With a focus on diversity and queer-friendly perspectives.
 | "Try it now": adjust background, own picture, card colours | ✅ ready |
 | Play screen for groups, copy & paste of the bot instruction | ✅ ready |
 | Page "Which AI?" (privacy guide) | ✅ ready |
-| Avatar builder (move, design, emotions) | 🔜 round 3 |
-| Chat (local model / API / copy & paste) | 🔜 round 3 |
+| Avatar builder (fur, pattern, eyes, nose, 17 extras, drag + keys, faces) | ✅ ready |
+| Optional design timer | ✅ ready |
+| Built-in chat (local model / EU API / copy & paste), avatar reacts | ✅ ready |
+| Save chat (Markdown) and avatar (SVG) | ✅ ready |
 | Evaluation and A4 PDF (with group name) | 🔜 round 4 |
 
 ## Try it

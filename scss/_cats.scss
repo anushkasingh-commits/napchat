@@ -54,7 +54,7 @@
 .cat-ear { fill: var(--ear); }
 .cat-blush { fill: var(--blush); opacity: 0.85; }
 .cat-nose { fill: var(--nose); }
-.cat-eye { fill: var(--line); }
+.cat-eye { fill: var(--eye, var(--line)); }
 .cat-glint { fill: #ffffff; }
 
 .cat-mouth {

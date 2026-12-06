@@ -95,13 +95,20 @@ Neue Adressen: `#/creator`, `#/try` (mit Look-Panel), `#/play`,
 `#/play/<n>`, `#/load/<setup>`. Seiten mit Formularen geben eine
 `bind`-Funktion zurück, die `router/renderRoute.js` aufruft.
 
+## Avatar und Chat (Runde 3)
+
+- `js/avatar/` – Daten (`avatarParts.js`, `itemShapes.js`), Zeichnung
+  (`drawAvatar.js` nutzt `js/cat/`), Baukasten (`avatarStudio.js`,
+  `bindStudio.js`, `bindDrag.js`), Timer. Jedes Ziehen geht auch mit
+  Pfeiltasten und Knöpfen (WCAG 2.5.7).
+- `js/chat/` – `sendChat.js` ist die eine Verbindung für das
+  OpenAI-kompatible Format; `guessMood.js` wählt das Gesicht des
+  Avatars über Wortlisten in `ui.md`.
+- Avatare, Chats und API-Schlüssel liegen nur im `sessionStorage`.
+
 ## Nächste Runden (Plan)
 
-- `js/creator/` – Formulare für Rollen- und Charakterkarten,
-  Export/Import (`.json`, Link mit der Config nach `#`, QR-Code),
-  Prüfung gegen ein Schema.
-- `js/avatar/` – Baukasten aus den Teilen in `js/cat/`, Ziehen + Tastatur.
-- `js/chat/` – eine Verbindung im OpenAI-kompatiblen Format (lokal und
-  EU-Anbieter), Copy-&-Paste-Modus, Emotionen über ein Stimmungs-Zeichen.
-- `js/report/` – Auswertung und Drucklayout für A4-PDF.
+- QR-Code für den Setup-Link.
+- `js/report/` – Auswertung (häufigste Wörter, längster Prompt mit
+  Wasserverbrauch, Rückfragen des Bots) und A4-PDF mit Gruppenname.
 - `tools/proxy.py` – optionaler lokaler Proxy, der den API-Schlüssel hält.

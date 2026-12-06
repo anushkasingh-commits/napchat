@@ -96,11 +96,20 @@ as checked `data:image/…` URLs, addresses only http/https. The API key
 is never part of a setup. Presets are Markdown files in
 `content/<lang>/presets/`, read by `config/parsePreset.js`.
 
+## Avatar and chat (round 3)
+
+- `js/avatar/` – data (`avatarParts.js`, `itemShapes.js`), drawing
+  (`drawAvatar.js` reuses `js/cat/`), builder (`avatarStudio.js`,
+  `bindStudio.js`, `bindDrag.js`), timer. Every drag also works with
+  arrow keys and buttons (WCAG 2.5.7).
+- `js/chat/` – `sendChat.js` is the one connector for the
+  OpenAI-compatible format; `guessMood.js` picks the avatar's face from
+  word lists in `ui.md`.
+- Avatars, chats and the API key live in `sessionStorage` only.
+
 ## Next rounds (plan)
 
 - QR code for the setup link.
-- `js/avatar/` – builder using `js/cat/` parts, drag + keyboard.
-- `js/chat/` – one connector for the OpenAI-compatible format (local and
-  EU providers), copy & paste mode, emotions from a mood tag.
-- `js/report/` – evaluation and print layout for A4 PDF.
+- `js/report/` – evaluation (most frequent words, longest prompt with
+  water use, follow-up questions of the bot) and A4 PDF with group name.
 - `tools/proxy.py` – optional local proxy that keeps the API key.

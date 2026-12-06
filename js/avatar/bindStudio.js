@@ -1,0 +1,104 @@
+import { t } from "../i18n/t.js";
+import { announce } from "../util/announce.js";
+import { ITEMS } from "./itemShapes.js";
+import { drawAvatar } from "./drawAvatar.js";
+import { itemList } from "./itemList.js";
+import { itemControls } from "./itemControls.js";
+import { loadAvatar } from "./loadAvatar.js";
+import { saveAvatar } from "./saveAvatar.js";
+import { validateAvatar } from "./validateAvatar.js";
+import { moveItem } from "./moveItem.js";
+import { bindDrag } from "./bindDrag.js";
+import { bindTimer } from "./bindTimer.js";
+
+/** Keys for the chosen extra → action. */
+const KEYS = { ArrowLeft: "left", ArrowRight: "right", ArrowUp: "up",
+  ArrowDown: "down", "+": "bigger", "-": "smaller", Delete: "remove",
+  Backspace: "remove" };
+
+/**
+ * Make the avatar builder of card i work. Every change is saved
+ * (only in this tab) and drawn at once.
+ *
+ * @param {number} i - card position
+ */
+export function bindStudio(i) {
+  const stage = document.getElementById("studio-stage");
+  if (!stage) return;
+  const area = document.getElementById("item-area");
+  let avatar = loadAvatar(i);
+  let selected = -1;
+  const draw = () => {
+    stage.innerHTML = drawAvatar(avatar, { selected, id: "studio" });
+  };
+  const list = (focus) => {
+    area.innerHTML = itemList(avatar.items, selected) +
+      itemControls(selected >= 0);
+    if (focus) area.querySelector(`[data-pick-item="${selected}"]`)?.focus();
+  };
+  const save = () => {
+    avatar = validateAvatar(avatar, i);
+    saveAvatar(i, avatar);
+  };
+  const act = (action, step) => {
+    if (selected < 0) return;
+    const name = t("avatar.item." + avatar.items[selected].id);
+    if (action === "remove") {
+      avatar.items.splice(selected, 1);
+      selected = Math.min(selected, avatar.items.length - 1);
+      announce(t("avatar.removed", { item: name }));
+    } else {
+      moveItem(avatar.items[selected], action, step);
+    }
+    save();
+    draw();
+    list(true);
+  };
+  document.getElementById("studio-form").addEventListener("change",
+    (event) => {
+      const key = event.target.name.replace("av-", "");
+      avatar[key] = event.target.value;
+      save();
+      draw();
+    });
+  document.querySelector(".item-picker").addEventListener("click",
+    (event) => {
+      const id = event.target.closest("[data-add-item]")?.dataset.addItem;
+      if (!id || avatar.items.length >= 30) return;
+      const shape = ITEMS.find((s) => s.id === id);
+      avatar.items.push({ id, x: shape.x, y: shape.y, size: 1 });
+      selected = avatar.items.length - 1;
+      save();
+      draw();
+      list(false);
+      announce(t("avatar.added", { item: t("avatar.item." + id) }));
+    });
+  area.addEventListener("click", (event) => {
+    const pick = event.target.closest("[data-pick-item]");
+    if (pick) {
+      selected = Number(pick.dataset.pickItem);
+      draw();
+      list(true);
+    }
+    const ctl = event.target.closest("[data-item-ctl]");
+    if (ctl) act(ctl.dataset.itemCtl);
+  });
+  area.addEventListener("keydown", (event) => {
+    const pick = event.target.closest("[data-pick-item]");
+    const action = KEYS[event.key];
+    if (!pick || !action) return;
+    event.preventDefault();
+    selected = Number(pick.dataset.pickItem);
+    act(action, event.shiftKey ? 12 : 4);
+  });
+  bindDrag(stage, () => avatar, (k) => {
+    selected = k;
+    draw();
+    list(false);
+  }, () => {
+    save();
+    list(false);
+  });
+  bindTimer();
+}
+

@@ -6,7 +6,7 @@ title: Welche KI?
 
 Im [Creator](#/creator) wählst du, wie die Bots sprechen. Diese Seite hilft dir bei der Entscheidung – mit Blick auf den Datenschutz.
 
-**Gerade (Runde 2)** arbeitet napchat mit **Copy & Paste**: Jede Gruppe kopiert die Bot-Anweisung ihrer Karte in eine Chat-App. Der eingebaute Chat mit lokalen Modellen und EU-Anbietern folgt in Runde 3. Die Verbindung kannst du im Creator schon wählen und speichern.
+**Zwei Wege:** Der **eingebaute Chat** spricht direkt mit einem lokalen Modell oder einem Anbieter, den du im Creator wählst (Schritt 5). Oder **Copy & Paste**: Jede Gruppe kopiert die Bot-Anweisung ihrer Karte in eine Chat-App.
 
 ## Von stark bis schwach beim Datenschutz
 

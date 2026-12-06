@@ -163,7 +163,7 @@ fieldset.field {
 .swatch:has(input:checked) {
   border-color: var(--line);
   background: var(--swatch);
-  color: #1f1b2e;
+  color: var(--swatch-ink, #1f1b2e);
   font-weight: 700;
 
   .chip-check {

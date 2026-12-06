@@ -2,6 +2,25 @@
 
 All notable changes are listed here. Newest first.
 
+## 0.3.0 – round 3: avatar builder and built-in chat
+
+- Avatar builder: fur, pattern, eyes, nose, face and 17 extras (hats,
+  glasses, hearing aid, backpack, jellyfish, pride / trans /
+  non-binary pins …). Extras can be dragged, or moved with arrow keys
+  and buttons (no dragging needed). Kept only in the browser tab.
+- Optional design timer (start, pause, +1 minute); it never blocks.
+- Built-in chat for OpenAI-compatible AIs (local models such as Ollama
+  or LM Studio, EU providers). The API key stays in the tab. Errors are
+  explained in plain language. The bot instruction stays hidden.
+- The avatar reacts to the bot's answers (happy, curious, surprised,
+  sad); word lists in `ui.md`.
+- Save the chat as Markdown and the avatar as SVG.
+- Creator: start with one character card, "+" adds one (up to 10),
+  quick menu and back / next.
+- Colour and background choices are filled chips with a ✓.
+- Logo cat and jellyfish are part of the HTML (no old logo while
+  loading); the jellyfish floats; meadow cats wander and do tricks.
+
 ## 0.2.0 – round 2: creator and play screen
 
 - Creator in six steps: method, role card, four character cards,
