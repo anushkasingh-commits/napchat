@@ -1,6 +1,7 @@
 import { drawCloud } from "./drawCloud.js";
 import { drawJelly } from "./drawJelly.js";
 import { makeStars } from "./makeStars.js";
+import { drawLogoCat } from "./drawLogoCat.js";
 
 /**
  * Clouds for the day sky: [top in %, seconds per trip, size].
@@ -11,7 +12,7 @@ const CLOUDS = [
 ];
 
 /**
- * Fill the decorative sky behind the header.
+ * Fill the decorative sky behind the header (and draw the logo cat).
  *
  * Day: drifting clouds and a floating jellyfish.
  * Night: stars and a moon (the glowing jellyfish link is in index.html,
@@ -29,6 +30,11 @@ export function buildSky() {
     `<div class="floating-jelly day-only">${drawJelly()}</div>` +
     `<div class="stars night-only">${makeStars(46)}</div>` +
     `<div class="moon night-only"></div>`;
+  // The "h" of the logo becomes the little cat.
+  const h = document.querySelector(".logo-h");
+  if (h) {
+    h.innerHTML = drawLogoCat() + '<span class="visually-hidden">h</span>';
+  }
   const link = document.querySelector(".jelly-link");
   if (link) link.insertAdjacentHTML("afterbegin", drawJelly());
 }

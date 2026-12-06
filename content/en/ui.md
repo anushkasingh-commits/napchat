@@ -16,7 +16,7 @@ How this file works:
 ## Menu
 
 - nav.label: Main menu
-- nav.logo: napchat – start page
+- nav.logo: start page
 - nav.home: Home
 - nav.methods: Methods
 - nav.creator: Creator

@@ -2,9 +2,12 @@
 // Footer and page layouts.
 // ---------------------------------------------------------------
 
+// Under the hills (11rem high) the footer has the colour of the front
+// hill's foot, so hills and bar melt into one.
 .site-footer {
-  background: var(--meadow);
   color: var(--text);
+  background: linear-gradient(transparent 10.9rem,
+    var(--hill-front-bottom) 10.9rem);
 }
 
 .footer-inner {

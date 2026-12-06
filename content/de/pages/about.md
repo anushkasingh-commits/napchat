@@ -6,7 +6,7 @@ title: Über napchat
 
 napchat ist ein freies, offenes Werkzeug für die Medienpädagogik. Es hilft Fachkräften, spielerische Workshops zu Chatbots und KI durchzuführen – mit Blick auf **Vielfalt** und **queerfreundliche Perspektiven**.
 
-Der Name: Katzen lieben Nickerchen (englisch „nap“), und in napchat wird gechattet. Das schräge **h** im Logo ist eine kleine Katze, die sich gerade gestreckt hat.
+Der Name: Katzen lieben Nickerchen (englisch „nap“), und in napchat wird gechattet. Das **h** im Logo ist eine kleine Katze: Ihr Körper ist der Stamm, ihr Schwanz der Bogen. Form und Farben stammen von der jellyqda-Qualle.
 
 ## Was napchat will
 

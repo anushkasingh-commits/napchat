@@ -30,10 +30,11 @@
     <div id="sky" class="sky" aria-hidden="true"></div>
 
     <div class="header-inner">
-      <a class="logo" href="#/" aria-label="napchat – home"
-        data-i18n-label="nav.logo">
-        <span aria-hidden="true">napc<span class="logo-h">h</span>at</span>
-      </a>
+      <!-- The link reads "napchat, start page": the drawn "h" keeps a
+           hidden letter h, so the name matches what people see. -->
+      <a class="logo" href="#/">napc<span class="logo-h">h</span>at<span
+        class="visually-hidden">, <span data-i18n="nav.logo">start page</span>
+        </span></a>
 
       <nav class="main-nav" aria-label="Main" data-i18n-label="nav.label">
         <ul>
@@ -86,6 +87,7 @@
   <footer class="site-footer">
     <!-- The meadow: cats walk by day and sleep at night. -->
     <div class="meadow">
+      <div id="meadow-hills" class="meadow-hills" aria-hidden="true"></div>
       <div id="meadow-cats" class="meadow-cats"></div>
     </div>
     <div class="footer-inner">

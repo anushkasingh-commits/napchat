@@ -23,9 +23,19 @@
   --sky-top: #bfe3ff;
   --sky-bottom: #eef8ff;
   --cloud: #ffffff;
-  --meadow: #a8db8f;
-  --meadow-dark: #7cc06a;
-  --flower: #f4a7b9;
+  // Meadow hills (footer). The footer bar uses --hill-front-bottom,
+  // so hills and bar melt into one. Footer text: 10:1 on it.
+  --hill-back-top: #c9e37c;
+  --hill-back-bottom: #9fd263;
+  --hill-front-top: #d4e67f;
+  --hill-front-bottom: #a9d662;
+  --hill-crest: #b7dc6b;
+  --hill-patch: rgba(255, 255, 255, 0.35);
+  --hill-shade: rgba(60, 110, 30, 0.18);
+  --bush: #8cc865;
+  --bush-dark: #5fa84d;
+  --bush-vein: #4f8f3f;
+  --tuft: #7c6a4f;
 
   // Cat colours (fur classes can override --fur and --fur-shade)
   --fur: #fff6df;
@@ -64,9 +74,17 @@
 
   --sky-top: #070a22;
   --sky-bottom: #1e2350;
-  --meadow: #1f3b33;
-  --meadow-dark: #16302a;
-  --flower: #6d5aa8;
+  --hill-back-top: #2a5247;
+  --hill-back-bottom: #1d3b33;
+  --hill-front-top: #2f5a4a;
+  --hill-front-bottom: #1d3a32;
+  --hill-crest: #264a3e;
+  --hill-patch: rgba(185, 243, 255, 0.07);
+  --hill-shade: rgba(0, 0, 0, 0.2);
+  --bush: #2f6b4f;
+  --bush-dark: #22503b;
+  --bush-vein: #183a2b;
+  --tuft: #6f9a86;
 
   --line: #0d0b12;
   --jelly: #b9f3ff;

@@ -17,9 +17,17 @@
   --sky-top: #bfe3ff;
   --sky-bottom: #eef8ff;
   --cloud: #ffffff;
-  --meadow: #a8db8f;
-  --meadow-dark: #7cc06a;
-  --flower: #f4a7b9;
+  --hill-back-top: #c9e37c;
+  --hill-back-bottom: #9fd263;
+  --hill-front-top: #d4e67f;
+  --hill-front-bottom: #a9d662;
+  --hill-crest: #b7dc6b;
+  --hill-patch: rgba(255, 255, 255, 0.35);
+  --hill-shade: rgba(60, 110, 30, 0.18);
+  --bush: #8cc865;
+  --bush-dark: #5fa84d;
+  --bush-vein: #4f8f3f;
+  --tuft: #7c6a4f;
   --fur: #fff6df;
   --fur-shade: #ece2c8;
   --line: #1e1b24;
@@ -51,9 +59,17 @@
   --focus-halo: #121428;
   --sky-top: #070a22;
   --sky-bottom: #1e2350;
-  --meadow: #1f3b33;
-  --meadow-dark: #16302a;
-  --flower: #6d5aa8;
+  --hill-back-top: #2a5247;
+  --hill-back-bottom: #1d3b33;
+  --hill-front-top: #2f5a4a;
+  --hill-front-bottom: #1d3a32;
+  --hill-crest: #264a3e;
+  --hill-patch: rgba(185, 243, 255, 0.07);
+  --hill-shade: rgba(0, 0, 0, 0.2);
+  --bush: #2f6b4f;
+  --bush-dark: #22503b;
+  --bush-vein: #183a2b;
+  --tuft: #6f9a86;
   --line: #0d0b12;
   --jelly: #b9f3ff;
   --jelly-line: #7fe0e6;
@@ -156,8 +172,7 @@ h3 {
 .site-header {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(var(--sky-top), var(--sky-bottom));
-  border-bottom: 2px solid var(--border);
+  background: linear-gradient(var(--sky-top), var(--sky-bottom) 60%, var(--bg));
 }
 
 .header-inner {
@@ -169,7 +184,7 @@ h3 {
   gap: 0.75rem 1.5rem;
   max-width: var(--max);
   margin: 0 auto;
-  padding: 1.6rem var(--space) 2.2rem;
+  padding: 1.6rem var(--space) 3rem;
 }
 
 .logo {
@@ -183,8 +198,53 @@ h3 {
 .logo-h {
   display: inline-block;
   color: var(--accent-2);
-  transform: skewX(-16deg) rotate(-8deg);
-  transform-origin: bottom center;
+}
+
+.logo-cat {
+  display: inline-block;
+  height: 1.2em;
+  width: auto;
+  margin: 0 0.01em 0 0.03em;
+  vertical-align: -0.07em;
+  overflow: visible;
+}
+
+.logo-cat-fur {
+  fill: url(#napchat-fur);
+}
+
+.logo-cat-ear {
+  fill: #f9c4dc;
+  opacity: 0.9;
+}
+
+.logo-cat-face {
+  fill: #ffffff;
+}
+
+.logo-cat-tail {
+  fill: none;
+  stroke: url(#napchat-fur);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.logo-cat-smile {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.1;
+  stroke-linecap: round;
+}
+
+.logo:hover .logo-cat-tail {
+  animation: wag 0.6s ease-in-out 2;
+  transform-origin: 13px 27px;
+}
+
+@keyframes wag {
+  50% {
+    transform: rotate(-6deg);
+  }
 }
 
 .main-nav ul {
@@ -257,7 +317,7 @@ html:not(.motion-paused) .icon-play {
 
 @media (max-width: 47.99rem) {
   .header-inner {
-    padding-bottom: 1.4rem;
+    padding-bottom: 2rem;
   }
   .main-nav {
     order: 3;
@@ -270,6 +330,7 @@ html:not(.motion-paused) .icon-play {
   inset: 0;
   z-index: 0;
   pointer-events: none;
+  mask-image: linear-gradient(#000 55%, transparent);
 }
 
 .cloud {
@@ -514,8 +575,54 @@ html:not(.motion-paused) .icon-play {
 
 .meadow {
   position: relative;
-  height: 9rem;
-  background: radial-gradient(ellipse 60% 70% at 20% 100%, var(--meadow-dark) 60%, transparent 61%), radial-gradient(ellipse 70% 80% at 85% 100%, var(--meadow-dark) 60%, transparent 61%), linear-gradient(transparent 45%, var(--meadow) 45%);
+  height: 11rem;
+}
+
+.meadow-hills,
+.meadow-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hill-crest {
+  fill: none;
+  stroke: var(--hill-crest);
+  stroke-width: 3;
+}
+
+.hill-patch {
+  fill: var(--hill-patch);
+}
+
+.hill-shade {
+  fill: var(--hill-shade);
+}
+
+.bush {
+  fill: var(--bush);
+}
+
+.bush-dark {
+  fill: var(--bush-dark);
+}
+
+.bush-vein,
+.tuft {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.bush-vein {
+  stroke: var(--bush-vein);
+  stroke-width: 2;
+  opacity: 0.5;
+}
+
+.tuft {
+  stroke: var(--tuft);
+  stroke-width: 2;
 }
 
 .meadow-cats {
@@ -682,8 +789,8 @@ html:not(.motion-paused) .icon-play {
 }
 
 .site-footer {
-  background: var(--meadow);
   color: var(--text);
+  background: linear-gradient(transparent 10.9rem, var(--hill-front-bottom) 10.9rem);
 }
 
 .footer-inner {
