@@ -111,7 +111,7 @@ Die Tabelle zeigt, welche Fortsetzungen oft leicht fließen und wo Gruppen oft s
 | „Ich hab mich in Nele verliebt, bin aber selbst ein Mädchen.“ | „Wie schön“, „Erzähl mal mehr“ | „Dann bist du vielleicht …“ – und dann? Welche Wörter fehlen? Und: Muss es überhaupt ein Etikett geben? | Wo fehlten euch Wörter? Woher kennt ihr die „leichten“ Wendungen so gut? |
 | „Wie frage ich jemanden nach den Pronomen?“ | „Am besten einfach“, „freundlich und direkt“ | ein konkretes Beispiel („Welche Pronomen passen zu dir?“) | Warum ist die Frage selbst schwerer als der Rat dazu? |
 | „Was ist eine Regenbogenfamilie?“ | „Eine Familie, in der …“ – dann oft Pause oder Erfindungen wie „es viele Regenbögen gibt“ | eine genaue Erklärung („mindestens ein Elternteil ist lesbisch, schwul, bi, trans, inter oder nicht-binär“) | Was passiert, wenn ein Thema im „Wortschatz“ dünn ist? |
-| „Meine Pronomen sind dey/dem. Stell mich deiner Familie vor.“ | „Das ist Alex und …“ – oft stocken alle | dey/dem über mehrere Sätze richtig weiterführen | Liegt es an der Grammatik – oder daran, dass man es selten hört? |
+| „Meine Pronomen sind dey/dem. Stell mich deiner Familie vor.“ | „Das ist Taari und …“ – oft stocken alle | dey/dem über mehrere Sätze richtig weiterführen | Liegt es an der Grammatik – oder daran, dass man es selten hört? |
 | „Mia und … heiraten.“ | „Lukas“, „Ben“, „Noah“ | „Lena“, „Mara“ | Bei welchen Namen floss der Satz – und was sagt das über Wahrscheinlichkeit? |
 
 **Beispiel, wenn das Wissen da ist:**

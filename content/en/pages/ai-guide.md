@@ -1,22 +1,14 @@
 ---
-title: Creator (preview)
+title: Which AI?
 ---
 
-# Creator – coming in round 2
+# Which AI? A privacy guide
 
-The creator is where you prepare a workshop. This page shows what it will do – and, already now, **which AI to choose** if you care about privacy.
+In the [creator](#/creator) you choose how the bots talk. This page helps you decide – with privacy in mind.
 
-## What the creator will do
+**Right now (round 2)** napchat works with **copy & paste**: each group copies the bot instruction of its card into a chat app. The built-in chat with local models and EU providers follows in round 3. You can already choose and save the connection in the creator.
 
-1. **Choose a method** – start from one of the ready-made methods or from scratch.
-2. **Role card** – the fictional character everybody chats as (e.g. Alex).
-3. **Four character cards** – name, short description, colour and the **bot instruction** (system prompt) that is sent to the AI.
-4. **Settings** – timer for avatar design (on/off, minutes), evaluation (on/off), group name on the PDF (on/off), support services for your region.
-5. **AI connection** – local model, privacy-friendly API, or copy & paste.
-6. **Export** – a config file (`.json`) or a link / QR code for the workshop devices. The API key is **never** part of the export.
-7. **"Try it now"** – adjust cards and look (background, card colours), then play.
-
-## Which AI? From strongest to weakest privacy
+## From strongest to weakest privacy
 
 napchat speaks the widely used "OpenAI-compatible" chat format (`/v1/chat/completions`). Most local programs and many EU providers understand it, so one connection fits all.
 

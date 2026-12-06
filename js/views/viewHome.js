@@ -28,7 +28,7 @@ export async function viewHome() {
       <p class="lead">${t("home.lead")}</p>
       <p class="hero-actions">
         <a class="button" href="#/methods">${t("home.ctaMethods")}</a>
-        <a class="button button--ghost" href="#/page/creator">
+        <a class="button button--ghost" href="#/creator">
           ${t("home.ctaCreator")}</a>
       </p>
     </section>

@@ -12,4 +12,6 @@ export const state = {
   strings: {},
   /** English UI texts, used when a key is missing in another language. */
   fallback: {},
+  /** The current workshop setup (see config/makeEmptyConfig.js). */
+  config: null,
 };

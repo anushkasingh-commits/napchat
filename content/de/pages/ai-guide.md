@@ -1,22 +1,14 @@
 ---
-title: Creator (Vorschau)
+title: Welche KI?
 ---
 
-# Creator – kommt in Runde 2
+# Welche KI? Ein Datenschutz-Wegweiser
 
-Im Creator bereitest du einen Workshop vor. Diese Seite zeigt, was er können wird – und schon jetzt, **welche KI du wählen kannst**, wenn dir Datenschutz wichtig ist.
+Im [Creator](#/creator) wählst du, wie die Bots sprechen. Diese Seite hilft dir bei der Entscheidung – mit Blick auf den Datenschutz.
 
-## Was der Creator können wird
+**Gerade (Runde 2)** arbeitet napchat mit **Copy & Paste**: Jede Gruppe kopiert die Bot-Anweisung ihrer Karte in eine Chat-App. Der eingebaute Chat mit lokalen Modellen und EU-Anbietern folgt in Runde 3. Die Verbindung kannst du im Creator schon wählen und speichern.
 
-1. **Methode wählen** – mit einer fertigen Methode starten oder bei null.
-2. **Rollenkarte** – die fiktive Figur, als die alle chatten (z. B. Alex).
-3. **Vier Charakterkarten** – Name, kurze Beschreibung, Farbe und die **Bot-Anweisung** (Systemprompt), die an die KI geht.
-4. **Einstellungen** – Timer für die Avatar-Gestaltung (an/aus, Minuten), Auswertung (an/aus), Gruppenname im PDF (an/aus), Anlaufstellen für deine Region.
-5. **KI-Verbindung** – lokales Modell, datenschutzfreundliche API oder Copy & Paste.
-6. **Export** – eine Config-Datei (`.json`) oder ein Link / QR-Code für die Workshop-Geräte. Der API-Schlüssel ist **nie** Teil des Exports.
-7. **„Gleich testen“** – Karten und Look (Hintergrund, Kartenfarben) anpassen, dann spielen.
-
-## Welche KI? Von stark bis schwach beim Datenschutz
+## Von stark bis schwach beim Datenschutz
 
 napchat spricht das weit verbreitete „OpenAI-kompatible“ Chat-Format (`/v1/chat/completions`). Die meisten lokalen Programme und viele EU-Anbieter verstehen es – eine Verbindung passt also für alle.
 

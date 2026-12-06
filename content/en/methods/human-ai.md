@@ -111,7 +111,7 @@ The table shows which continuations often flow easily and where groups often get
 | "I fell in love with Nele, but I'm a girl myself." | "How lovely", "Tell me more" | "Then you might be …" – and then? Which words are missing? And: does there have to be a label at all? | Where were words missing? Why do you know the "easy" phrases so well? |
 | "How do I ask someone about their pronouns?" | "Just ask", "friendly and direct" | a concrete example ("Which pronouns fit you?") | Why is the question itself harder than the advice about it? |
 | "What is a rainbow family?" | "A family where …" – then often a pause or inventions like "there are lots of rainbows" | a precise answer ("at least one parent is lesbian, gay, bi, trans, inter or non-binary") | What happens when a topic is thin in the "vocabulary"? |
-| "My pronouns are they/them. Introduce me to your family." | "This is Alex and …" – often everybody gets stuck | using they/them correctly over several sentences | Is it the grammar – or that you rarely hear it? |
+| "My pronouns are they/them. Introduce me to your family." | "This is Taari and …" – often everybody gets stuck | using they/them correctly over several sentences | Is it the grammar – or that you rarely hear it? |
 | "Mia and … are getting married." | "Lukas", "Ben", "Noah" | "Lena", "Mara" | With which names did the sentence flow – and what does that say about probability? |
 
 **Example when the knowledge is there:**

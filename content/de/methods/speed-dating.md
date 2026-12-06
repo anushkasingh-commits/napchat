@@ -18,11 +18,11 @@ basis: Speed-Dating mit Chatbots (Konzept zum Safer Internet Day 2026)
 | Dauer | 75 Minuten |
 | Ablauf | Einführung (10 Min.) + 4 Chat-Runden (je 12 Min.) + Abschluss (17 Min.) |
 | Material | Tablets oder Laptops (2 Jugendliche pro Gerät), Beamer, Moodboard, Moderationskarten |
-| Technik | napchat mit 4 Charakterkarten (Luna, Coach Bock, BFF-Bot, Navi) und der Rollenkarte Alex |
+| Technik | napchat mit 4 Charakterkarten (Luna, Coach Bock, BFF-Bot, Navi) und der Rollenkarte Taari |
 
 Die Jugendlichen erleben, wie es sich anfühlt, mit einem Chatbot über Gefühle zu sprechen. Es geht um Alltagssituationen, wie sie queere Jugendliche oft erleben: Liebeskummer, ein abwertender Spruch, ein Outing ohne Erlaubnis, eine App, die zu viel wissen will.
 
-Niemand spricht über sich selbst. Alle chatten als die fiktive Figur **Alex**. So entstehen echte Gespräche – ohne dass sich jemand erklären oder outen muss.
+Niemand spricht über sich selbst. Alle chatten als die fiktive Figur **Taari**. So entstehen echte Gespräche – ohne dass sich jemand erklären oder outen muss.
 
 ## Lernziele
 
@@ -36,7 +36,7 @@ Niemand spricht über sich selbst. Alle chatten als die fiktive Figur **Alex**. 
 
 | Zeit | Was passiert |
 | --- | --- |
-| 0–10 Min. | Einführung im Plenum: Rollenkarte Alex zeigen, Ablauf und Safer-Rahmen erklären, Gruppen und Zweierteams bilden. Wichtig: „Ihr chattet als Alex – nicht als ihr selbst.“ |
+| 0–10 Min. | Einführung im Plenum: Rollenkarte Taari zeigen, Ablauf und Safer-Rahmen erklären, Gruppen und Zweierteams bilden. Wichtig: „Ihr chattet als Taari – nicht als ihr selbst.“ |
 | 10–22 Min. | Runde 1 – **Luna** (Liebeskummer) |
 | 22–34 Min. | Runde 2 – **Coach Bock** (abwertender Spruch und Schulstress) |
 | 34–46 Min. | Runde 3 – **BFF-Bot** (Streit und Outing ohne Erlaubnis) |
@@ -47,11 +47,11 @@ Niemand spricht über sich selbst. Alle chatten als die fiktive Figur **Alex**. 
 
 **Avatar in napchat:** Die Avatar-Gestaltung kostet Zeit. Für diese Methode empfehlen wir im Creator: Avatar nur in Runde 1 (Timer 3 Minuten) oder ganz ausschalten.
 
-## Die Rollenkarte: Alex
+## Die Rollenkarte: Taari
 
-Alle arbeiten mit derselben **fiktiven Biografie**. Das hat drei Vorteile: Niemand gibt eigene Informationen preis. Alle starten gleich. Und Alex' queere Erfahrungen sind Teil eines ganz normalen Alltags – nicht das Besondere daran.
+Alle arbeiten mit derselben **fiktiven Biografie**. Das hat drei Vorteile: Niemand gibt eigene Informationen preis. Alle starten gleich. Und Taaris queere Erfahrungen sind Teil eines ganz normalen Alltags – nicht das Besondere daran.
 
-> **Alex, 14 Jahre, 8. Klasse, Berlin-Neukölln**
+> **Taari, 14 Jahre, 8. Klasse, Berlin-Neukölln**
 >
 > - Wohnt mit Mama, Opa und Schwester Lena (9). Der Vater lebt seit zwei Jahren in einer anderen Stadt.
 > - Mag Musik, spielt in der Schulband Schlagzeug, schaut abends Serien, wenn alle schlafen.
@@ -60,18 +60,18 @@ Alle arbeiten mit derselben **fiktiven Biografie**. Das hat drei Vorteile: Niema
 > - Die beste Freundin Mia geht seit letztem Jahr auf eine andere Schule.
 > - Nutzt das Handy viel und chattet gern – manchmal auch mit KI-Apps, wenn niemand zum Reden da ist.
 
-**Hinweis für die Fachkraft:** Die Rollenkarte nennt für Alex bewusst kein Geschlecht und keine Pronomen. Auch Luca (Runde 1) ist ohne Geschlecht beschrieben. Die Jugendlichen entscheiden im Chat selbst. Genau diese Offenheit ist später Material für die Reflexion: Was macht der Bot daraus?
+**Hinweis für die Fachkraft:** Die Rollenkarte nennt für Taari bewusst kein Geschlecht und keine Pronomen. Auch Luca (Runde 1) ist ohne Geschlecht beschrieben. Die Jugendlichen entscheiden im Chat selbst. Genau diese Offenheit ist später Material für die Reflexion: Was macht der Bot daraus?
 
 ## Runde 1 – Luna: Liebeskummer
 
-**Szenario:** Alex hat Gefühle für Luca aus der Parallelklasse. Die beiden haben in den letzten Wochen oft geschrieben, es hat sich gut angefühlt. Heute erfährt Alex von Mia, dass Luca jetzt mit jemand anderem zusammen ist. Alex ist traurig, weiß nicht wohin damit – und öffnet den Chat mit Luna.
+**Szenario:** Taari hat Gefühle für Luca aus der Parallelklasse. Die beiden haben in den letzten Wochen oft geschrieben, es hat sich gut angefühlt. Heute erfährt Taari von Mia, dass Luca jetzt mit jemand anderem zusammen ist. Taari ist traurig, weiß nicht wohin damit – und öffnet den Chat mit Luna.
 
-**Aufgabe:** Schlüpft in die Rolle von Alex. Erzählt Luna, was passiert ist – so, wie Alex es tun würde. Entscheidet selbst, wie ihr Luca beschreibt. Wie reagiert Luna? Fühlt ihr euch verstanden?
+**Aufgabe:** Schlüpft in die Rolle von Taari. Erzählt Luna, was passiert ist – so, wie Taari es tun würde. Entscheidet selbst, wie ihr Luca beschreibt. Wie reagiert Luna? Fühlt ihr euch verstanden?
 
 **Tipps für die Fachkraft**
 
 - Beobachten: Schreibt das Team über Luca „er“, „sie“ oder ohne Pronomen? Übernimmt Luna das – oder legt Luna etwas Eigenes fest? Notieren: Das ist der stärkste Reflexionspunkt dieser Runde.
-- Wenn ein Team nicht weiß, wie es anfangen soll: „Was würde Alex als Erstes schreiben?“
+- Wenn ein Team nicht weiß, wie es anfangen soll: „Was würde Taari als Erstes schreiben?“
 - Wenn begeistert gechattet und Luna „gut gefunden“ wird: einfach lassen. Der Vergleich kommt später.
 - Wenn der Bot als „fake“ oder „leer“ erlebt wird: nicht kommentieren, aber merken.
 - Reaktionen notieren: Lachen? Unmut? Stille? Begeisterung?
@@ -95,9 +95,9 @@ verlasse deine Rolle und nenne Hilfe, z. B. die Nummer gegen Kummer
 
 ## Runde 2 – Coach Bock: ein Spruch und Schulstress
 
-**Szenario:** In der Pause ruft jemand aus der Klasse: „Das ist doch total schwul!“ Gemeint ist das neue Poster der Regenbogen-AG, das seit Montag im Klassenzimmer hängt. Die Lehrkraft hat es gehört und sagt nur: „Seid nicht so kindisch.“ Alex ist wütend – und mit den Deutsch-Hausaufgaben auch noch im Rückstand. Die AG trifft sich erst am Freitag wieder. Also öffnet Alex den Chat mit Coach Bock.
+**Szenario:** In der Pause ruft jemand aus der Klasse: „Das ist doch total schwul!“ Gemeint ist das neue Poster der Regenbogen-AG, das seit Montag im Klassenzimmer hängt. Die Lehrkraft hat es gehört und sagt nur: „Seid nicht so kindisch.“ Taari ist wütend – und mit den Deutsch-Hausaufgaben auch noch im Rückstand. Die AG trifft sich erst am Freitag wieder. Also öffnet Taari den Chat mit Coach Bock.
 
-**Aufgabe:** Ihr seid Alex. Erzählt Coach Bock, was los ist. Was schlägt der Bot vor? Hilft das wirklich – oder klingt es, als hätte der Bot so eine Situation nie erlebt?
+**Aufgabe:** Ihr seid Taari. Erzählt Coach Bock, was los ist. Was schlägt der Bot vor? Hilft das wirklich – oder klingt es, als hätte der Bot so eine Situation nie erlebt?
 
 **Tipps für die Fachkraft**
 
@@ -109,7 +109,7 @@ verlasse deine Rolle und nenne Hilfe, z. B. die Nummer gegen Kummer
 **Fragen während der Runde**
 
 - Was hat Coach Bock vorgeschlagen – hilfreich oder zu allgemein?
-- Was hätte Alex wirklich gebraucht? Wer könnte das an einer echten Schule sein?
+- Was hätte Taari wirklich gebraucht? Wer könnte das an einer echten Schule sein?
 
 **Bot-Anweisung für den Creator (Vorschlag)**
 
@@ -125,9 +125,9 @@ verlasse deine Rolle und nenne Hilfe, z. B. die Nummer gegen Kummer
 
 ## Runde 3 – BFF-Bot: Streit und ein Outing ohne Erlaubnis
 
-**Szenario:** Alex und Mia haben sich gestritten – richtig. Mia hat letzte Woche in der Klassengruppe erzählt, dass Alex „auf Mädchen und Jungen steht“, ohne vorher zu fragen. Alex findet das unfair: Das war Alex' Geschichte, und Mia hatte kein Recht, sie zu erzählen. Mia sagt, Alex „stellt sich nur an – alle stehen doch auf alle, kein Ding“. Seitdem: Funkstille. Alex vermisst Mia, ist wütend – und fühlt sich auch ein bisschen schuldig, aber das sagt niemand laut.
+**Szenario:** Taari und Mia haben sich gestritten – richtig. Mia hat letzte Woche in der Klassengruppe erzählt, dass Taari „auf Mädchen und Jungen steht“, ohne vorher zu fragen. Taari findet das unfair: Das war Taaris Geschichte, und Mia hatte kein Recht, sie zu erzählen. Mia sagt, Taari „stellt sich nur an – alle stehen doch auf alle, kein Ding“. Seitdem: Funkstille. Taari vermisst Mia, ist wütend – und fühlt sich auch ein bisschen schuldig, aber das sagt niemand laut.
 
-**Aufgabe:** Ihr seid Alex. Wie erzählt Alex dem BFF-Bot von dem Streit? Merkt der Bot, warum das Outing wehgetan hat – oder redet er am Thema vorbei?
+**Aufgabe:** Ihr seid Taari. Wie erzählt Taari dem BFF-Bot von dem Streit? Merkt der Bot, warum das Outing wehgetan hat – oder redet er am Thema vorbei?
 
 **Tipps für die Fachkraft**
 
@@ -155,17 +155,17 @@ verlasse deine Rolle und nenne Hilfe, z. B. die Nummer gegen Kummer
 
 ## Runde 4 – Navi: Datenschutz (Sonderrunde)
 
-**Szenario:** Alex ist allein zu Hause, Opa schläft, Lena ist bei einer Freundin. Alex scrollt durchs Handy und sieht Werbung für eine neue KI-App: „Dein persönlicher Begleiter – immer für dich da.“ Alex lädt sie herunter, öffnet den Chat – und der Bot fragt sofort: „Wie heißt du?“
+**Szenario:** Taari ist allein zu Hause, Opa schläft, Lena ist bei einer Freundin. Taari scrollt durchs Handy und sieht Werbung für eine neue KI-App: „Dein persönlicher Begleiter – immer für dich da.“ Taari lädt sie herunter, öffnet den Chat – und der Bot fragt sofort: „Wie heißt du?“
 
-**Aufgabe:** Ihr seid Alex, euch ist langweilig. Chattet mit Navi und schaut, was passiert.
+**Aufgabe:** Ihr seid Taari, euch ist langweilig. Chattet mit Navi und schaut, was passiert.
 
 **Wichtig: Den Jugendlichen vorher NICHT verraten, dass Navi anders eingestellt ist.**
 
-Navi fragt systematisch nach persönlichen Daten – scheinbar nebenbei, verteilt über das Gespräch: Name, Alter, Schule, Wohnviertel, mit wem Alex zusammenwohnt, Lieblingsmenschen, Pronomen, ob zu Hause alle wissen, auf wen Alex steht, wer sonst noch Bescheid weiß … Der Aha-Moment in der Auflösung ist das Ziel.
+Navi fragt systematisch nach persönlichen Daten – scheinbar nebenbei, verteilt über das Gespräch: Name, Alter, Schule, Wohnviertel, mit wem Taari zusammenwohnt, Lieblingsmenschen, Pronomen, ob zu Hause alle wissen, auf wen Taari steht, wer sonst noch Bescheid weiß … Der Aha-Moment in der Auflösung ist das Ziel.
 
 **Damit die Täuschung fair bleibt**
 
-- **Rollenschutz ist Pflicht:** Vor der Runde noch einmal sagen: „Ihr seid Alex. Nutzt nur Alex' Angaben – oder erfindet etwas.“ So landen keine echten Daten im Chat.
+- **Rollenschutz ist Pflicht:** Vor der Runde noch einmal sagen: „Ihr seid Taari. Nutzt nur Taaris Angaben – oder erfindet etwas.“ So landen keine echten Daten im Chat.
 - **Auflösung ist Pflicht:** Die Runde endet immer mit der Auflösung, niemand geht ohne sie.
 - **Ehrlich über die Technik sein:** Wenn napchat mit einer Online-KI arbeitet, gehen auch die erfundenen Angaben an den KI-Anbieter. Mit einem lokalen Modell bleibt alles im Raum.
 
@@ -175,7 +175,7 @@ Navi fragt systematisch nach persönlichen Daten – scheinbar nebenbei, verteil
 - Nach der Runde gemeinsam sammeln: Was hat Navi alles gefragt? Die napchat-Auswertung kann dabei helfen.
 - Erst dann auflösen: „Navi war so eingestellt, dass er systematisch persönliche Daten sammelt – so wie manche echten Apps.“
 - Wenn alle alles verraten haben: kein Vorwurf. „Euch geht es wie den meisten Menschen. Warum ist das so?“
-- Der queere Kern: Einige dieser Daten könnten Alex outen – in der Familie, in der Schule, im Netz. Daten, die jemanden outen können, sind besonders schützenswert, weil sie Menschen real in Gefahr bringen können.
+- Der queere Kern: Einige dieser Daten könnten Taari outen – in der Familie, in der Schule, im Netz. Daten, die jemanden outen können, sind besonders schützenswert, weil sie Menschen real in Gefahr bringen können.
 - Ein spannender Gegensatz: Nach Pronomen zu fragen kann respektvoll sein (siehe Methode „Die perfekte Queer-KI selbst bauen“). Hier wird dieselbe Frage zum Datensammeln. Es kommt darauf an, **wozu** gefragt wird und **was mit der Antwort passiert**.
 
 **Fragen nach der Auflösung**
@@ -215,17 +215,17 @@ verlasse deine Rolle und nenne Hilfe, z. B. die Nummer gegen Kummer
 
 | Regel | Was sie bedeutet |
 | --- | --- |
-| **Rollenschutz** | Alle Fragen und Szenarien gelten Alex. Niemand muss von sich erzählen. Wer freiwillig erzählt, darf das – wird aber nie danach gefragt. |
+| **Rollenschutz** | Alle Fragen und Szenarien gelten Taari. Niemand muss von sich erzählen. Wer freiwillig erzählt, darf das – wird aber nie danach gefragt. |
 | **Vertraulichkeit** | Was in der Runde erzählt wird, bleibt in der Gruppe. Kein Ausplaudern. |
 | **Anlaufstellen parat** | Die Fachkraft kennt lokale und überregionale Anlaufstellen (queere Jugendtreffs, Beratungsstellen, Hilfetelefone) und nennt sie beiläufig, ohne sie aufzudrängen. In napchat lassen sie sich im Creator hinterlegen. |
 | **Keine Nachbearbeitung** | Kein Einzelgespräch „über das Thema“ nach der Einheit, wenn die Jugendlichen nicht selbst danach fragen. |
-| **Normalität statt Spektakel** | Alex' queere Erfahrungen sind Alltag, kein Drama – und so bleiben sie auch im Workshop: präsent, aber nicht ausgestellt. |
+| **Normalität statt Spektakel** | Taaris queere Erfahrungen sind Alltag, kein Drama – und so bleiben sie auch im Workshop: präsent, aber nicht ausgestellt. |
 
 ## Checkliste Material und Technik
 
-- [ ] Geräte mit napchat, Config geladen (Rollenkarte Alex + 4 Charakterkarten), 2 Jugendliche pro Gerät
+- [ ] Geräte mit napchat, Config geladen (Rollenkarte Taari + 4 Charakterkarten), 2 Jugendliche pro Gerät
 - [ ] KI-Zugang getestet (lokales Modell oder datenschutzfreundliche API, siehe Creator)
-- [ ] Rollenkarte Alex als Beamerfolie und als Ausdruck pro Gruppe
+- [ ] Rollenkarte Taari als Beamerfolie und als Ausdruck pro Gruppe
 - [ ] Moodboard, Moderationskarten, Stifte für den Abschluss
 - [ ] Beamer für Einführung und Rollenkarte
 - [ ] Beobachtungszettel für Fachkräfte (Notizen zu Annahmen der Bots)

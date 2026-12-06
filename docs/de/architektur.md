@@ -80,6 +80,21 @@ damit die Seite ohne Build läuft. Alle Farben sind CSS-Variablen in
 Nur `localStorage`, Schlüssel mit `napchat.` davor (siehe
 Datenschutzseite). Helfer: `util/storageGet.js`, `util/storageSet.js`.
 
+## Setup (Config)
+
+Ein Setup ist ein JSON-Objekt (`config/makeEmptyConfig.js`,
+Schema-Version `napchat: 1`). Alles, was hereinkommt – Datei, Link,
+Vorlage –, geht durch `config/validateConfig.js`: nur bekannte Felder,
+auf eine Höchstlänge gekürzt, Farben und Hintergründe aus festen Listen,
+Bilder nur als geprüfte `data:image/…`-URLs, Adressen nur http/https.
+Der API-Schlüssel ist nie Teil eines Setups. Vorlagen sind
+Markdown-Dateien in `content/<lang>/presets/`, gelesen von
+`config/parsePreset.js`.
+
+Neue Adressen: `#/creator`, `#/try` (mit Look-Panel), `#/play`,
+`#/play/<n>`, `#/load/<setup>`. Seiten mit Formularen geben eine
+`bind`-Funktion zurück, die `router/renderRoute.js` aufruft.
+
 ## Nächste Runden (Plan)
 
 - `js/creator/` – Formulare für Rollen- und Charakterkarten,

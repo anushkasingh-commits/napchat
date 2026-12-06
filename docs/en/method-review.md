@@ -10,8 +10,8 @@ we changed and **why**, so every change can be traced and undone.
 
 | What | Before | Now | Why |
 | --- | --- | --- | --- |
-| Character | "Taari" (build your bot) and "Alex" (speed dating) with the same biography | one shared **role card Alex**, name can be changed in the creator | One character under two names is confusing; napchat has exactly one role card. |
-| Pronouns for Alex | partly implied | role card and scenarios without pronouns for Alex | The young people decide – this is material for observation. |
+| Character | "Taari" (build your bot) and "Alex" (speed dating) with the same biography | one shared **role card Taari**, name can be changed in the creator | One character under two names is confusing; napchat has exactly one role card. |
+| Pronouns for Taari | partly implied | role card and scenarios without pronouns for Taari | The young people decide – this is material for observation. |
 | Safety | no rule for real emergencies in the bots | every bot instruction leaves its role in a real emergency and points to a helpline | Even fictional role play can trigger real distress. |
 | Online AI | not mentioned | note: chats go to the provider, so never real data | Transparency, especially at the data-collecting station. |
 | Bot instructions | only described | concrete suggestions for the creator | napchat needs the system prompts as text. |
@@ -62,8 +62,11 @@ we changed and **why**, so every change can be traced and undone.
 | Platform accounts | young people would need own accounts (age limits!) | facilitator sets up AI once in the creator |
 | Audre Lorde | translation only | original quote, question focused on "models of big companies" |
 
-## Open questions for the team
+## Decisions
 
-- Should the character be called **Alex** or **Taari**? (Both are possible in the creator; Alex is the default.)
+- The character is called **Taari** (can be changed in the creator).
+- The method texts are licensed **CC BY 4.0**.
+
+## Note on the bias check
+
 - The name pairs in the bias check come from the German context. A note for other countries is added.
-- Licence of the method texts: CC BY 4.0 is proposed. Does it fit the foundations?

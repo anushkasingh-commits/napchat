@@ -1,0 +1,40 @@
+import { validateConfig } from "../config/validateConfig.js";
+
+/**
+ * Read all creator fields into a config.
+ *
+ * The look (background, image) is not in this form; it is taken over
+ * from the current config. The result is validated.
+ *
+ * @param {HTMLFormElement} form - the creator form
+ * @param {object} current - current config (for the look)
+ * @returns {object} validated config
+ */
+export function readCreatorForm(form, current) {
+  const data = new FormData(form);
+  const get = (name) => String(data.get(name) ?? "");
+  return validateConfig({
+    title: get("c-title"),
+    method: get("c-method"),
+    role: { name: get("c-role-name"), text: get("c-role-text") },
+    cards: [0, 1, 2, 3].map((i) => ({
+      name: get(`c-card${i}-name`),
+      description: get(`c-card${i}-desc`),
+      color: get(`c-card${i}-color`),
+      prompt: get(`c-card${i}-prompt`),
+    })),
+    settings: {
+      timer: data.has("c-timer"),
+      minutes: get("c-minutes"),
+      evaluation: data.has("c-evaluation"),
+      groupName: data.has("c-groupname"),
+      support: get("c-support"),
+    },
+    ai: {
+      preset: get("c-ai-preset"),
+      baseUrl: get("c-ai-url"),
+      model: get("c-ai-model"),
+    },
+    look: current.look,
+  });
+}

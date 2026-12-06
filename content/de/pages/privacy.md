@@ -17,8 +17,11 @@ napchat nutzt den lokalen Speicher des Browsers (`localStorage`) für wenige Ein
 | `napchat.lang` | deine Sprache (en / de) | damit die Seite beim nächsten Mal deine Sprache spricht |
 | `napchat.theme` | Tag- oder Nacht-Look | damit der Look so bleibt, wie du ihn gewählt hast |
 | `napchat.motion` | Animationen an oder pausiert | damit pausierte Animationen pausiert bleiben |
+| `napchat.config` | dein Workshop-Setup aus dem Creator (Karten, Einstellungen, Look, ggf. ein Hintergrundbild) | damit das Setup auf diesem Gerät bereit ist |
 
-Du kannst diese Einträge jederzeit in den Browser-Einstellungen löschen (Website-Daten). In einer späteren Runde bekommt napchat außerdem einen Knopf **„Alles löschen“** – wichtig für geteilte Workshop-Geräte.
+Du kannst diese Einträge jederzeit in den Browser-Einstellungen löschen (Website-Daten). Oder nutze den Knopf **„Alles auf diesem Gerät löschen“** am Ende des [Creators](#/creator) – wichtig für geteilte Workshop-Geräte.
+
+Ein Setup, das du **als Link teilst**, steckt im Teil der Adresse nach `#`. Diesen Teil schicken Browser nie an einen Server. Ein Hintergrundbild ist nicht Teil des Links.
 
 Diese Einträge sind für Funktionen, die du selbst wählst, unbedingt nötig. Dafür braucht es kein Einwilligungs-Banner, und niemand kann dich damit verfolgen.
 
@@ -28,12 +31,12 @@ napchat liegt auf **GitHub Pages**. Wenn du die Seite öffnest, bekommt GitHub t
 
 **Noch privater:** Du kannst napchat als lokale Kopie ganz ohne Internet nutzen (`python3 tools/serve.py`, siehe README).
 
-## Chatten mit einer KI (kommt in Runde 2)
+## Chatten mit einer KI
 
-Sobald der Chat fertig ist, wird wichtig: **Was im Chat getippt wird, geht an die KI, die du auswählst.**
+**Was im Chat getippt wird, geht an die KI, die du auswählst.** Bei Copy & Paste ist das die Chat-App, in die ihr die Bot-Anweisung kopiert.
 
 - Mit einem **lokalen Modell** (z. B. Ollama auf dem Workshop-Laptop) bleibt der Chat im Raum.
 - Mit einem **Online-Anbieter** (z. B. Mistral AI) geht der Chat an diese Firma. Es gilt deren Datenschutzerklärung.
 - Der **API-Schlüssel** kommt nie in exportierte Dateien.
 
-Der Creator wird datenschutzfreundliche Möglichkeiten empfehlen, von stark bis schwach. In allen Methoden chatten alle als fiktive Figur – **bitte nie echte persönliche Daten eintippen.**
+Die Seite [Welche KI?](#/page/ai-guide) zeigt datenschutzfreundliche Möglichkeiten, von stark bis schwach. In allen Methoden chatten alle als fiktive Figur – **bitte nie echte persönliche Daten eintippen.**

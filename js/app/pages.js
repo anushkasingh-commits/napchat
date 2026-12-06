@@ -9,5 +9,5 @@ export const PAGES = [
   "privacy",
   "accessibility",
   "credits",
-  "creator",
+  "ai-guide",
 ];

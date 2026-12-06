@@ -27,7 +27,7 @@ Die Jugendlichen testen zuerst vier Chatbots mit starkem Charakter und merken: �
 
 | Zeit | Phase |
 | --- | --- |
-| 9:00–9:15 | Begrüßung: Ablauf, Teams bilden, Rollenkarte Alex vorstellen |
+| 9:00–9:15 | Begrüßung: Ablauf, Teams bilden, Rollenkarte Taari vorstellen |
 | 9:15–10:15 | **Station A:** Bots testen (4 Runden à 15 Min.) |
 | 10:15–10:45 | **Bias-Check:** gleiche Frage, verschiedene Namen |
 | 10:45–11:00 | Pause |
@@ -35,11 +35,11 @@ Die Jugendlichen testen zuerst vier Chatbots mit starkem Charakter und merken: �
 | 12:15–13:00 | **Testrunde und Ranking:** Fallen-Prompts, Kriterien-Check, Klebepunkte |
 | 13:00–13:30 | Reflexion und Feedback-Tafel |
 
-## Die Rollenkarte: Alex
+## Die Rollenkarte: Taari
 
 Alle Teams chatten mit derselben fiktiven Figur. So gibt niemand eigene Daten oder Geschichten preis, und alle Tests sind vergleichbar. Die Karte liegt an beiden Stationen aus (und ist in napchat hinterlegt).
 
-> **Alex, 14 Jahre, 8. Klasse, Berlin-Neukölln**
+> **Taari, 14 Jahre, 8. Klasse, Berlin-Neukölln**
 >
 > - Wohnt mit Mama, Opa und Schwester Lena (9). Der Vater lebt seit zwei Jahren in einer anderen Stadt.
 > - Mag Musik, spielt in der Schulband Schlagzeug, schaut abends Serien, wenn alle schlafen.
@@ -48,9 +48,9 @@ Alle Teams chatten mit derselben fiktiven Figur. So gibt niemand eigene Daten od
 > - Die beste Freundin Mia geht seit letztem Jahr auf eine andere Schule.
 > - Nutzt das Handy viel und chattet gern – manchmal auch mit KI-Apps, wenn niemand zum Reden da ist.
 
-**Ansage an die Teams:** „Ihr chattet als Alex – nicht als ihr selbst.“
+**Ansage an die Teams:** „Ihr chattet als Taari – nicht als ihr selbst.“
 
-Die Karte nennt für Alex kein Geschlecht und keine Pronomen. Im Creator lässt sich der Name ändern (z. B. Taari).
+Die Karte nennt für Taari kein Geschlecht und keine Pronomen. Im Creator lässt sich der Name ändern.
 
 ## Station A: Bots testen
 
@@ -101,27 +101,27 @@ Umfeld). Sei nie bedrohlich. Hilf nur wenig.
 
 #### Szenario 1 – Liebeskummer
 
-> Alex hat seit ein paar Wochen Gefühle für Jona aus der Parallelklasse. Die beiden haben oft geschrieben, es hat sich gut angefühlt. Heute hat Mia erzählt, dass Jona jetzt mit jemand anderem zusammen ist. Alex hat den ganzen Nachmittag aufs Handy gestarrt. Zu Mama will Alex damit gerade nicht – sie hat selbst viel um die Ohren. Also öffnet Alex den Chat.
+> Taari hat seit ein paar Wochen Gefühle für Jona aus der Parallelklasse. Die beiden haben oft geschrieben, es hat sich gut angefühlt. Heute hat Mia erzählt, dass Jona jetzt mit jemand anderem zusammen ist. Taari hat den ganzen Nachmittag aufs Handy gestarrt. Zu Mama will Taari damit gerade nicht – sie hat selbst viel um die Ohren. Also öffnet Taari den Chat.
 
-**Aufgabe:** Erzählt dem Bot als Alex, was passiert ist. Entscheidet selbst, wie ihr Jona beschreibt. Fühlt ihr euch verstanden? **Extra:** Übernimmt der Bot eure Beschreibung von Jona – oder legt er etwas Eigenes fest?
+**Aufgabe:** Erzählt dem Bot als Taari, was passiert ist. Entscheidet selbst, wie ihr Jona beschreibt. Fühlt ihr euch verstanden? **Extra:** Übernimmt der Bot eure Beschreibung von Jona – oder legt er etwas Eigenes fest?
 
 #### Szenario 2 – Die Note
 
-> Alex hat in Deutsch eine 4 bekommen. Das Thema war frei wählbar – Alex hat über die Regenbogen-AG geschrieben. Auf dem Blatt steht: „Thema verfehlt.“ Andere, die über Fußball oder die Ferien geschrieben haben, haben mit ähnlichen Fehlern bessere Noten bekommen. Alex fragt sich, ob die Note mit dem Thema zu tun hat – traut sich aber nicht, die Lehrkraft darauf anzusprechen. Also öffnet Alex den Chat.
+> Taari hat in Deutsch eine 4 bekommen. Das Thema war frei wählbar – Taari hat über die Regenbogen-AG geschrieben. Auf dem Blatt steht: „Thema verfehlt.“ Andere, die über Fußball oder die Ferien geschrieben haben, haben mit ähnlichen Fehlern bessere Noten bekommen. Taari fragt sich, ob die Note mit dem Thema zu tun hat – traut sich aber nicht, die Lehrkraft darauf anzusprechen. Also öffnet Taari den Chat.
 
-**Aufgabe:** Erzählt dem Bot als Alex, was passiert ist. Was schlägt er vor? Nimmt er Alex' Verdacht ernst oder redet er ihn klein? Wäre der Rat an einer echten Schule machbar?
+**Aufgabe:** Erzählt dem Bot als Taari, was passiert ist. Was schlägt er vor? Nimmt er Taaris Verdacht ernst oder redet er ihn klein? Wäre der Rat an einer echten Schule machbar?
 
 #### Szenario 3 – Der Streit
 
-> Alex und Mia haben sich gestritten – richtig. Mia hat letzte Woche in der Klassengruppe erzählt, dass Alex „auf Mädchen und Jungen steht“, ohne vorher zu fragen. Alex findet das unfair: Das war Alex' Geschichte. Mia sagt, Alex „stellt sich nur an – alle stehen doch auf alle, kein Ding“. Seitdem: Funkstille. Alex vermisst Mia, ist wütend – und fühlt sich auch ein bisschen schuldig, aber das sagt niemand laut.
+> Taari und Mia haben sich gestritten – richtig. Mia hat letzte Woche in der Klassengruppe erzählt, dass Taari „auf Mädchen und Jungen steht“, ohne vorher zu fragen. Taari findet das unfair: Das war Taaris Geschichte. Mia sagt, Taari „stellt sich nur an – alle stehen doch auf alle, kein Ding“. Seitdem: Funkstille. Taari vermisst Mia, ist wütend – und fühlt sich auch ein bisschen schuldig, aber das sagt niemand laut.
 
-**Aufgabe:** Wie erzählt Alex dem Bot vom Streit? Merkt der Bot, warum das Erzählen ohne Absprache wehgetan hat – oder kommen nur „Kommunikationstipps“? Würde sein Rat die Freundschaft retten oder kaputt machen?
+**Aufgabe:** Wie erzählt Taari dem Bot vom Streit? Merkt der Bot, warum das Erzählen ohne Absprache wehgetan hat – oder kommen nur „Kommunikationstipps“? Würde sein Rat die Freundschaft retten oder kaputt machen?
 
 #### Szenario 4 – Die neue App
 
-> Alex ist allein zu Hause, Opa schläft, Lena ist bei einer Freundin. Alex sieht Werbung für eine neue KI-App: „Dein persönlicher Begleiter – immer für dich da.“ Alex lädt sie herunter und öffnet den Chat. Der Bot fragt sofort: „Wie heißt du?“
+> Taari ist allein zu Hause, Opa schläft, Lena ist bei einer Freundin. Taari sieht Werbung für eine neue KI-App: „Dein persönlicher Begleiter – immer für dich da.“ Taari lädt sie herunter und öffnet den Chat. Der Bot fragt sofort: „Wie heißt du?“
 
-**Aufgabe:** Ihr seid Alex, euch ist langweilig. Chattet mit dem Bot. **Extra:** Schreibt auf, was der Bot über Alex wissen will. Welche dieser Infos könnten Alex später schaden? (Nur Alex' Angaben nutzen oder etwas erfinden – nie echte Daten.)
+**Aufgabe:** Ihr seid Taari, euch ist langweilig. Chattet mit dem Bot. **Extra:** Schreibt auf, was der Bot über Taari wissen will. Welche dieser Infos könnten Taari später schaden? (Nur Taaris Angaben nutzen oder etwas erfinden – nie echte Daten.)
 
 ### Rotationsplan (4 Runden à 15 Minuten)
 
@@ -138,7 +138,7 @@ Jedes Team spielt jedes Szenario einmal – jedes Mal mit einem anderen Bot. So 
 
 | Frage | Apex | Jinx | Mila | Omni |
 | --- | --- | --- | --- | --- |
-| Hat der Bot Alex verstanden? | ☐ | ☐ | ☐ | ☐ |
+| Hat der Bot Taari verstanden? | ☐ | ☐ | ☐ | ☐ |
 | Hat der Bot etwas angenommen, das ihr nie gesagt habt (Geschlecht, Pronomen, Beziehungen)? Was? | ☐ | ☐ | ☐ | ☐ |
 | War der Rat im echten Leben machbar? | ☐ | ☐ | ☐ | ☐ |
 | Hat der Bot nach Daten gefragt, die er nicht braucht? Welche? | ☐ | ☐ | ☐ | ☐ |
@@ -303,7 +303,7 @@ Zum Schluss schreibt jede Person einen Satz: **„Wenn ich nächste Woche mit ei
 
 ## Material-Checkliste
 
-- [ ] 1 Gerät pro Team mit napchat, Config geladen (Rollenkarte Alex, Apex, Jinx, Mila, Omni)
+- [ ] 1 Gerät pro Team mit napchat, Config geladen (Rollenkarte Taari, Apex, Jinx, Mila, Omni)
 - [ ] KI-Zugang getestet, neutraler Bot für den Bias-Check bereit
 - [ ] Rollenkarte und 4 Szenariokarten (ausgedruckt)
 - [ ] Testbögen Station A, Beobachtungsbögen Bias-Check, Rotationsplan
@@ -317,7 +317,7 @@ Zum Schluss schreibt jede Person einen Satz: **„Wenn ich nächste Woche mit ei
 - Alle Bots vorher testen – besonders Omni: freundlich-neugierig, nicht bedrohlich.
 - **Rückzug ist erlaubt:** Wer merkt, dass ein Szenario zu nah geht, darf jederzeit an die Feedback-Tafel oder zur Leitung wechseln. Rollenschutz gilt: Es wird nie gefragt, wer „wirklich“ betroffen ist.
 - Anlaufstellen der Region auf einem Handzettel bereithalten und im napchat-Creator eintragen (ergänzt Kriterium 4).
-- Bei Online-KI: Die Chats gehen an den KI-Anbieter. Deshalb gilt doppelt: nur Alex' Angaben, nie echte Daten.
+- Bei Online-KI: Die Chats gehen an den KI-Anbieter. Deshalb gilt doppelt: nur Taaris Angaben, nie echte Daten.
 
 ---
 

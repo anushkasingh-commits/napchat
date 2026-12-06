@@ -2,25 +2,26 @@ import { drawBush } from "./drawBush.js";
 import { drawTuft } from "./drawTuft.js";
 
 /** Bushes: [x, y, size]. */
-const BUSHES = [[110, 104, 1], [1125, 112, 1.4], [300, 186, 0.8],
-  [985, 196, 0.85]];
+const BUSHES = [[180, 112, 1.1], [1880, 118, 1.5], [520, 190, 0.9],
+  [1620, 198, 0.9]];
 
 /** Grass tufts: [x, y]. */
-const TUFTS = [[200, 118], [520, 92], [760, 168], [880, 120],
-  [1060, 150], [60, 196], [640, 205], [420, 200]];
+const TUFTS = [[340, 118], [860, 94], [1260, 168], [1460, 122],
+  [1760, 150], [100, 198], [1060, 206], [700, 202]];
 
 /** Light and dark spots on the grass: [x, y, width, class]. */
-const SPOTS = [[260, 112, 42, "patch"], [700, 80, 46, "patch"],
-  [1010, 134, 52, "patch"], [560, 176, 40, "patch"],
-  [320, 146, 36, "shade"], [880, 176, 40, "shade"],
-  [1150, 200, 34, "shade"]];
+const SPOTS = [[430, 114, 60, "patch"], [1160, 80, 70, "patch"],
+  [1680, 136, 80, "patch"], [930, 178, 60, "patch"],
+  [540, 148, 54, "shade"], [1460, 178, 60, "shade"],
+  [1910, 202, 50, "shade"]];
 
 /**
- * Draw the rolling hills of the footer meadow (viewBox 0 0 1200 220).
+ * Draw the rolling hills of the footer meadow (viewBox 0 0 2000 220).
  *
  * Three soft hills, bushes, tufts and spots. All colours are CSS
  * variables, so the same drawing becomes a night meadow in dark mode.
- * Only `slice` scaling is used, so bushes never get squashed.
+ * The drawing is very wide, so on normal screens only the sides are
+ * cut (slice), never the tops of the hills. Bushes never get squashed.
  *
  * @returns {string} SVG markup, decoration only
  */
@@ -30,7 +31,7 @@ export function drawMeadow() {
   const spots = SPOTS.map(([x, y, w, cls]) =>
     `<ellipse class="hill-${cls}" cx="${x}" cy="${y}" rx="${w}"
       ry="6"/>`).join("");
-  return `<svg class="meadow-svg" viewBox="0 0 1200 220"
+  return `<svg class="meadow-svg" viewBox="0 0 2000 220"
     preserveAspectRatio="xMidYMax slice" aria-hidden="true"
     focusable="false">
     <defs>
@@ -41,12 +42,12 @@ export function drawMeadow() {
         ${stop("hill-front-top", 0)}${stop("hill-front-bottom", 1)}
       </linearGradient>
     </defs>
-    <path fill="url(#hill-back)" d="M0 122 C200 72 420 52 640 54
-      C860 56 1050 82 1200 112 V220 H0 Z"/>
+    <path fill="url(#hill-back)" d="M0 124 C320 70 700 50 1060 54
+      C1420 58 1740 84 2000 116 V220 H0 Z"/>
     ${drawBush(...BUSHES[0])}${drawBush(...BUSHES[1])}
-    <path fill="url(#hill-front)" d="M0 152 C150 132 330 127 520 142
-      C600 149 660 160 700 172 C780 156 980 148 1200 162 V220 H0 Z"/>
-    <path class="hill-crest" d="M520 142 C640 152 740 188 790 220"/>
+    <path fill="url(#hill-front)" d="M0 152 C250 130 550 126 860 142
+      C1000 149 1100 160 1160 172 C1300 154 1640 146 2000 162 V220 H0 Z"/>
+    <path class="hill-crest" d="M860 142 C1060 152 1230 188 1310 220"/>
     ${spots}
     ${drawBush(...BUSHES[2])}${drawBush(...BUSHES[3])}
     ${TUFTS.map(([x, y]) => drawTuft(x, y)).join("")}

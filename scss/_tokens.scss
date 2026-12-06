@@ -18,6 +18,8 @@
   --chip-text: #3b2a75;   // 9.9:1
   --focus: #1f1b2e;
   --focus-halo: #ffffff;
+  --danger: #a3261f;      // red, 7:1 on --card
+  --field-bg: #ffffff;
 
   // Scenery
   --sky-top: #bfe3ff;
@@ -45,9 +47,6 @@
   --blush: #f7c1c8;
   --nose: #e0869a;
 
-  // Jellyfish
-  --jelly: #c9b6ff;
-  --jelly-line: #6a4fc4;
 
   // Sizes
   --radius: 1rem;
@@ -71,6 +70,8 @@
   --chip-text: #e6ddff;
   --focus: #ffe58a;
   --focus-halo: #121428;
+  --danger: #ffb0a6;      // 9.6:1 on --card
+  --field-bg: #121428;
 
   --sky-top: #070a22;
   --sky-bottom: #1e2350;
@@ -87,6 +88,4 @@
   --tuft: #6f9a86;
 
   --line: #0d0b12;
-  --jelly: #b9f3ff;
-  --jelly-line: #7fe0e6;
 }

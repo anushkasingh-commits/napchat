@@ -1,0 +1,18 @@
+import { t } from "../i18n/t.js";
+import { AI_PRESETS } from "../config/aiPresets.js";
+
+/**
+ * When another AI connection is picked: fill in its address and model,
+ * show its note, hide the fields for copy & paste.
+ *
+ * @param {HTMLFormElement} form - the creator form
+ */
+export function applyAiPreset(form) {
+  const preset = AI_PRESETS.find((p) => p.id === form["c-ai-preset"].value);
+  if (!preset) return;
+  form["c-ai-url"].value = preset.baseUrl;
+  form["c-ai-model"].value = preset.model;
+  form.querySelector(".ai-fields").hidden = preset.mode === "copy";
+  document.getElementById("c-ai-note").textContent =
+    t("ai.preset." + preset.id);
+}

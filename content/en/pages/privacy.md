@@ -17,8 +17,11 @@ napchat uses the browser's local storage (`localStorage`) for a few settings. Th
 | `napchat.lang` | your language (en / de) | so the page speaks your language next time |
 | `napchat.theme` | day or night look | so the look stays as you chose it |
 | `napchat.motion` | animations on or paused | so the animations stay paused if you paused them |
+| `napchat.config` | your workshop setup from the creator (cards, settings, look, maybe a background picture) | so the setup is ready on this device |
 
-You can delete these entries at any time in your browser settings (site data). In a later round, napchat will also have a **"Delete everything"** button – important for shared workshop devices.
+You can delete these entries at any time in your browser settings (site data). Or use the **"Delete everything on this device"** button at the end of the [creator](#/creator) – important for shared workshop devices.
+
+A setup you **share as a link** is packed into the part of the address after `#`. Browsers never send that part to a server. A background picture is not part of the link.
 
 These entries are strictly necessary for functions you choose yourself. No consent banner is needed for them, and nobody can use them to track you.
 
@@ -28,12 +31,12 @@ napchat is hosted on **GitHub Pages**. When you open the page, GitHub receives t
 
 **Even more private:** you can run napchat from a local copy without any internet connection (`python3 tools/serve.py`, see README).
 
-## Chatting with an AI (coming in round 2)
+## Chatting with an AI
 
-As soon as the chat is ready, this will matter: **whatever is typed in the chat goes to the AI you choose.**
+**Whatever is typed in the chat goes to the AI you choose.** With copy & paste, that is the chat app you paste the bot instruction into.
 
 - With a **local model** (e.g. Ollama on the workshop laptop) the chat stays in the room.
 - With an **online provider** (e.g. Mistral AI) the chat goes to that company. Its privacy policy applies.
 - The **API key** is never put into exported files.
 
-The creator will recommend privacy-friendly options, from strongest to weakest. In all methods everybody chats as a fictional character – **please never type real personal data.**
+The page [Which AI?](#/page/ai-guide) lists privacy-friendly options, from strongest to weakest. In all methods everybody chats as a fictional character – **please never type real personal data.**

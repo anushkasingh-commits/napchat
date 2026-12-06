@@ -1,20 +1,29 @@
 /**
- * Draw the napchat jellyfish (a little hello to jellyqda).
+ * Draw the jellyqda jellyfish (the original jellyqda logo shape).
  *
- * viewBox 0 0 60 90. Colours come from CSS (.jelly-*), at night it glows.
+ * The gradient needs an id that is unique on the page, so callers
+ * pass one. Colours: violet → sky blue, white face, like jellyqda.
  *
+ * @param {string} [id="jq-body"] - unique id for the gradient
  * @returns {string} SVG markup, hidden from screen readers
  */
-export function drawJelly() {
-  return `<svg class="jelly-svg" viewBox="0 0 60 90" aria-hidden="true"
+export function drawJelly(id = "jq-body") {
+  return `<svg class="jelly-svg" viewBox="14 14 36 38" aria-hidden="true"
     focusable="false">
-    <path class="jelly-tentacle" d="M18 38 C13 52 23 60 16 76
-      M27 39 C24 54 32 64 27 84 M36 39 C40 54 31 64 36 82
-      M44 38 C49 52 39 60 45 74"/>
-    <path class="jelly-bell" d="M8 35 C8 14 21 4 30 4 C39 4 52 14 52 35
-      C46 39 41 35 37 39 C33 35 27 35 23 39 C19 35 14 39 8 35 Z"/>
-    <circle class="jelly-face" cx="24" cy="24" r="2"/>
-    <circle class="jelly-face" cx="36" cy="24" r="2"/>
-    <path class="jelly-smile" d="M26 29 Q30 32 34 29"/>
+    <defs>
+      <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#a78bfa"/>
+        <stop offset="1" stop-color="#38bdf8"/>
+      </linearGradient>
+    </defs>
+    <path d="M16 32c0-9 7-16 16-16s16 7 16 16c0 2-1.5 3-3 3H19
+      c-1.5 0-3-1-3-3z" fill="url(#${id})"/>
+    <path d="M22 37c0 6-3 8-3 12M28 37c0 6 2 8 0 13M36 37c0 6-2 8 0 13
+      M42 37c0 6 3 8 3 12" stroke="url(#${id})" stroke-width="3"
+      fill="none" stroke-linecap="round"/>
+    <circle cx="27" cy="27" r="2.3" fill="#fff"/>
+    <circle cx="37" cy="27" r="2.3" fill="#fff"/>
+    <path d="M29.5 30.5q2.5 2 5 0" stroke="#fff" stroke-width="1.6"
+      fill="none" stroke-linecap="round"/>
   </svg>`;
 }

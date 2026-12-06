@@ -2,6 +2,26 @@
 
 All notable changes are listed here. Newest first.
 
+## 0.2.0 – round 2: creator and play screen
+
+- Creator in six steps: method, role card, four character cards,
+  settings, AI connection, share and test. Saved automatically, only on
+  this device.
+- Ready-made card sets for the three methods (`content/<lang>/presets/`),
+  with the role card Taari.
+- Export and import as `.json`, and a setup link (packed after `#`, never
+  sent to a server). The API key is never part of a setup.
+- "Try it now": background (meadow, sky, night, lavender, plain, own
+  picture) and card colours, changes show at once.
+- Play screen: groups tap their character card; the card page shows the
+  role card and the bot instruction with a copy button.
+- "Delete everything on this device" for shared workshop devices.
+- Page "Which AI?" (was the creator preview).
+- jellyqda jellyfish in the header (static, glows at night); the
+  day/night button is a cat that is awake by day and asleep at night;
+  the meadow is no longer cut off.
+- The character is called Taari; texts are CC BY 4.0.
+
 ## 0.1.1 – round 1, polish
 
 - Logo: the "h" is a little cat, its tail forms the arch; shape and

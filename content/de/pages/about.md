@@ -22,7 +22,7 @@ Der Name: Katzen lieben Nickerchen (englisch „nap“), und in napchat wird gec
 3. **Spielen:** Gruppen wählen ihre Charakterkarte, gestalten einen Katzen-Avatar und chatten mit dem Bot.
 4. **Reflektieren:** Eine einfache Auswertung zeigt, worüber gesprochen wurde. Chat, Avatar und Auswertung lassen sich als A4-PDF speichern.
 
-*Stand: Das ist Runde 1. Startseite, die drei Methoden und der Look sind fertig. Creator, Avatar-Baukasten und Chat folgen in den nächsten Runden (siehe [Creator-Vorschau](#/page/creator)).*
+*Stand: Das ist Runde 2. Startseite, die drei Methoden, der Look und der [Creator](#/creator) mit „Gleich testen“ und Copy & Paste sind fertig. Avatar-Baukasten, eingebauter Chat, Auswertung und PDF folgen in Runde 3. Welche KI passt? Siehe [Welche KI?](#/page/ai-guide).*
 
 ## Grundsätze
 

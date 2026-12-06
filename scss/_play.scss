@@ -1,0 +1,170 @@
+// ---------------------------------------------------------------
+// Play screen: stage backgrounds and the character cards.
+// Card text is always dark (--play-text) because card colours are
+// light pastels in both themes: 12:1 or more on every card colour.
+// ---------------------------------------------------------------
+
+.stage {
+  --play-text: #1f1b2e;
+  margin: 1.5rem 0;
+  padding: 1.5rem 1rem 2rem;
+  border-radius: var(--radius);
+  background-size: cover;
+  background-position: center;
+}
+
+// Each background keeps the heading readable (a soft panel behind it)
+.stage-head {
+  max-width: 40rem;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  text-align: center;
+
+  h1 {
+    margin: 0 0 0.4rem;
+  }
+
+  p {
+    margin: 0.3rem 0;
+  }
+}
+
+.stage--meadow {
+  background: linear-gradient(var(--sky-top), var(--sky-bottom) 55%,
+    var(--hill-front-top) 56%, var(--hill-front-bottom));
+}
+
+.stage--sky {
+  background: linear-gradient(var(--sky-top), var(--sky-bottom));
+}
+
+.stage--night {
+  background: radial-gradient(circle at 80% 15%, #3a3f7a, transparent
+    25%), linear-gradient(#070a22, #1e2350);
+}
+
+.stage--lavender {
+  background: linear-gradient(135deg, #e4d9ff, #f3d4f7);
+}
+
+.stage--plain {
+  background: var(--bg);
+  border: 2px solid var(--border);
+}
+
+.play-role {
+  font-weight: 700;
+}
+
+.play-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.play-card,
+.card-head {
+  position: relative;
+  padding: 1rem 1.25rem 1.25rem;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card-bg, #fff6df);
+  color: var(--play-text, #1f1b2e);
+
+  h1,
+  h2,
+  a {
+    color: inherit;
+  }
+}
+
+.play-card {
+  text-align: center;
+  transition: transform 0.2s ease;
+
+  h2 {
+    margin: 0.4rem 0;
+  }
+
+  // The whole card is clickable: the link stretches over it
+  a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius);
+  }
+
+  a:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+
+  &:has(a:focus-visible) {
+    outline: 4px solid var(--focus);
+    outline-offset: 4px;
+    box-shadow: 0 0 0 8px var(--focus-halo);
+  }
+
+  &:hover {
+    transform: translateY(-4px) rotate(-1deg);
+  }
+}
+
+.play-card-cat {
+  display: inline-block;
+  width: 6rem;
+
+  svg {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  --play-text: #1f1b2e;
+
+  h1 {
+    margin: 0 0 0.3rem;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.steps-list li {
+  margin: 0.4rem 0;
+}
+
+.prompt-box {
+  margin-top: 1rem;
+
+  summary {
+    min-height: 2.75rem;
+    padding: 0.5rem 0;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  pre {
+    max-height: 22rem;
+    padding: 1rem;
+    overflow: auto;
+    white-space: pre-wrap;
+    background: var(--chip-bg);
+    color: var(--chip-text);
+    border-radius: var(--radius-small);
+  }
+}
+
+.look-colors .swatches {
+  margin: 0.75rem 0;
+}

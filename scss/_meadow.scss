@@ -2,9 +2,12 @@
 // Footer meadow with walking (day) and sleeping (night) cats.
 // ---------------------------------------------------------------
 
+// Height grows with the width (the drawing is 2000 × 220), so the
+// tops of the hills are never cut off.
 .meadow {
   position: relative;
-  height: 11rem;
+  // unquote: plain CSS max(), not the Sass function
+  height: unquote("max(11rem, 11.2vw)");
 }
 
 // The hills (js/scene/drawMeadow.js) fill the whole meadow.

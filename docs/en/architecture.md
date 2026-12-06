@@ -38,6 +38,14 @@ index.html ── loads css/main.css and js/app/main.js
 | `#/method/<id>` | one method | `views/viewMethod.js` |
 | `#/method/<id>/<section>` | … and jumps to a section | |
 | `#/page/<id>` | a text page | `views/viewPage.js` |
+| `#/creator` | the creator | `creator/viewCreator.js` |
+| `#/try` | play screen with look panel | `play/viewPlay.js` |
+| `#/play` | play screen for groups | `play/viewPlay.js` |
+| `#/play/<n>` | one character card (0–3) | `play/viewCard.js` |
+| `#/load/<setup>` | load a shared setup | `play/viewLoad.js` |
+
+Pages with forms or buttons return a `bind` function;
+`router/renderRoute.js` calls it once the page is on screen.
 
 Only ids listed in `app/methods.js` and `app/pages.js` can be loaded.
 
@@ -55,7 +63,7 @@ Only ids listed in `app/methods.js` and `app/pages.js` can be loaded.
 All text is HTML-escaped first. Only a small set of formats becomes HTML
 (headings, lists, tables, quotes, code, bold, italic, links). Links with
 other schemes than http, https and mailto (e.g. `javascript:`) become
-`#`. This matters for round 2, when configs can be imported.
+`#`. This matters because setups can be imported.
 
 ## Decoration and accessibility
 
@@ -78,10 +86,19 @@ page runs without a build. All colours are CSS variables in
 Only `localStorage`, keys prefixed with `napchat.` (see the privacy
 page). Helpers: `util/storageGet.js`, `util/storageSet.js`.
 
+## Setup (config)
+
+A setup is one JSON object (`config/makeEmptyConfig.js`, schema
+version `napchat: 1`). Everything that comes in – file, link, preset –
+goes through `config/validateConfig.js`: only known fields, cut to a
+maximum length, colours and backgrounds from fixed lists, pictures only
+as checked `data:image/…` URLs, addresses only http/https. The API key
+is never part of a setup. Presets are Markdown files in
+`content/<lang>/presets/`, read by `config/parsePreset.js`.
+
 ## Next rounds (plan)
 
-- `js/creator/` – forms for role card and character cards, export/import
-  (`.json`, link with the config after `#`, QR code), schema check.
+- QR code for the setup link.
 - `js/avatar/` – builder using `js/cat/` parts, drag + keyboard.
 - `js/chat/` – one connector for the OpenAI-compatible format (local and
   EU providers), copy & paste mode, emotions from a mood tag.

@@ -7,16 +7,39 @@
  *   "#/method/speed-dating"    → { view: "method", id: "speed-dating" }
  *   "#/method/x/schedule"      → … plus section: "schedule"
  *   "#/page/privacy"           → { view: "page", id: "privacy" }
+ *   "#/creator"                → { view: "creator" }
+ *   "#/try"                    → { view: "play", edit: true }
+ *   "#/play" / "#/play/2"      → { view: "play" } / { view: "card" }
+ *   "#/load/<packed setup>"    → { view: "load", id: "<packed>" }
  *
  * @param {string} hash - location.hash
- * @returns {{view: string, id?: string, section?: string}}
+ * @returns {{view: string, id?: string, section?: string, edit?: boolean}}
  */
 export function parseRoute(hash) {
   const parts = hash.replace(/^#\/?/, "").split("/").filter(Boolean);
-  const [first, id, section] = parts.map(decodeURIComponent);
+  const [first, id, section] = parts.map(safeDecode);
   if (!first) return { view: "home" };
   if (first === "methods") return { view: "home", section: "methods" };
   if (first === "method" && id) return { view: "method", id, section };
   if (first === "page" && id) return { view: "page", id, section };
+  if (first === "creator") return { view: "creator" };
+  if (first === "try") return { view: "play", edit: true };
+  if (first === "play" && id) return { view: "card", id };
+  if (first === "play") return { view: "play" };
+  if (first === "load") return { view: "load", id: id || "" };
   return { view: "missing" };
+}
+
+/**
+ * Decode one address part; broken parts are kept as they are.
+ *
+ * @param {string} part - address part
+ * @returns {string}
+ */
+function safeDecode(part) {
+  try {
+    return decodeURIComponent(part);
+  } catch {
+    return part;
+  }
 }

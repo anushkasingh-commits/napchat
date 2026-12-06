@@ -1,0 +1,195 @@
+// ---------------------------------------------------------------
+// Forms: creator panels, fields, colour swatches, radios, status.
+// Inputs keep a visible border (WCAG 1.4.11: 3:1 against the panel).
+// ---------------------------------------------------------------
+
+.panel {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+
+  > h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0;
+  }
+}
+
+.creator {
+  max-width: 48rem;
+}
+
+.field {
+  margin: 1rem 0;
+
+  > label,
+  > legend {
+    display: block;
+    font-weight: 700;
+  }
+}
+
+fieldset.field {
+  padding: 0;
+  border: 0;
+}
+
+.field input[type="text"],
+.field input[type="url"],
+.field input[type="number"],
+.field textarea,
+.field select {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--muted);
+  border-radius: var(--radius-small);
+  background: var(--field-bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.field input[type="number"] {
+  max-width: 8rem;
+}
+
+.field textarea {
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.field-hint {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.field--check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  input {
+    width: 1.5rem;
+    height: 1.5rem;
+    accent-color: var(--accent);
+  }
+}
+
+.card-fieldset {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+
+  > legend {
+    padding: 0 0.4rem;
+    font-weight: 700;
+  }
+}
+
+// Colour swatches and radio choices: big, tappable labels (2.5.8)
+.swatches,
+.radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  > legend {
+    width: 100%;
+    margin-bottom: 0.4rem;
+  }
+}
+
+.swatch,
+.radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.8rem;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+
+  input {
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0;
+    accent-color: var(--accent);
+  }
+
+  &:has(input:checked) {
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+
+  &:has(input:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
+.swatch-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-right: 0.15rem;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.button--try {
+  background: var(--accent-2);
+  border-color: var(--accent-2);
+  color: var(--on-accent);
+}
+
+.button--danger {
+  background: transparent;
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+// A file input hidden inside a button-like label
+.file-button {
+  position: relative;
+
+  &:has(input:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+}
+
+.visually-hidden-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.field input[type="file"] {
+  display: block;
+  min-height: 2.75rem;
+  margin-top: 0.35rem;
+  font: inherit;
+}
+
+.status {
+  min-height: 1.5em;
+  font-weight: 700;
+}

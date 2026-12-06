@@ -16,15 +16,18 @@ Perspektiven.
   LM Studio …), EU-Anbieter wie Mistral AI als Option
 - 📦 Export und Import jedes Workshop-Setups
 
-## Stand: Runde 1
+## Stand: Runde 2
 
 | Teil | Stand |
 | --- | --- |
 | Startseite, Tag/Nacht-Look, Wiesen-Katzen, Himmel mit Qualle | ✅ fertig |
 | Drei fertige Methoden (geprüft und korrigiert) | ✅ fertig |
 | Seiten: Über, Datenschutz, Barrierefreiheit, Credits | ✅ fertig |
-| Creator (Rollenkarte, 4 Charakterkarten, Einstellungen, Export) | 🔜 Runde 2 |
-| „Gleich testen“: Karten und Look anpassen | 🔜 Runde 2 |
+| Creator (Rollenkarte, 4 Charakterkarten, Einstellungen, Export, Link) | ✅ fertig |
+| Fertige Kartensets für die drei Methoden | ✅ fertig |
+| „Gleich testen“: Hintergrund, eigenes Bild, Kartenfarben | ✅ fertig |
+| Spielbildschirm für Gruppen, Copy & Paste der Bot-Anweisung | ✅ fertig |
+| Seite „Welche KI?“ (Datenschutz-Wegweiser) | ✅ fertig |
 | Avatar-Baukasten (bewegen, gestalten, Emotionen) | 🔜 Runde 3 |
 | Chat (lokales Modell / API / Copy & Paste) | 🔜 Runde 3 |
 | Auswertung und A4-PDF (mit Gruppenname) | 🔜 Runde 4 |

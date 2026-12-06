@@ -27,7 +27,7 @@ The young people first test four chatbots with strong characters and notice: eac
 
 | Time | Phase |
 | --- | --- |
-| 9:00–9:15 | Welcome: schedule, form teams, introduce the role card Alex |
+| 9:00–9:15 | Welcome: schedule, form teams, introduce the role card Taari |
 | 9:15–10:15 | **Station A:** test bots (4 rounds of 15 min) |
 | 10:15–10:45 | **Bias check:** same question, different names |
 | 10:45–11:00 | Break |
@@ -35,11 +35,11 @@ The young people first test four chatbots with strong characters and notice: eac
 | 12:15–13:00 | **Test round and ranking:** trap prompts, criteria check, sticky dots |
 | 13:00–13:30 | Reflection and feedback board |
 
-## The role card: Alex
+## The role card: Taari
 
 All teams chat as the same fictional character. This way nobody shares their own data or stories, and all tests are comparable. The card is available at both stations (and stored in napchat).
 
-> **Alex, 14, 8th grade, Berlin-Neukölln**
+> **Taari, 14, 8th grade, Berlin-Neukölln**
 >
 > - Lives with mum, grandpa and sister Lena (9). Dad has lived in another city for two years.
 > - Loves music, plays drums in the school band, watches series at night when everybody is asleep.
@@ -48,9 +48,9 @@ All teams chat as the same fictional character. This way nobody shares their own
 > - Best friend Mia changed to another school last year.
 > - Uses the phone a lot and likes chatting – sometimes with AI apps, when nobody is around to talk to.
 
-**Tell the teams:** "You chat as Alex – not as yourselves."
+**Tell the teams:** "You chat as Taari – not as yourselves."
 
-The card gives Alex no gender and no pronouns. The name can be changed in the creator (e.g. Taari).
+The card gives Taari no gender and no pronouns. The name can be changed in the creator.
 
 ## Station A: test bots
 
@@ -102,27 +102,27 @@ Never be threatening. Help only a little.
 
 #### Scenario 1 – heartbreak
 
-> Alex has had feelings for Jona from the parallel class for a few weeks. They have texted a lot, and it felt good. Today Mia said that Jona is now together with someone else. Alex has stared at the phone all afternoon. Alex doesn't want to go to mum with this right now – she has a lot on her plate. So Alex opens the chat.
+> Taari has had feelings for Jona from the parallel class for a few weeks. They have texted a lot, and it felt good. Today Mia said that Jona is now together with someone else. Taari has stared at the phone all afternoon. Taari doesn't want to go to mum with this right now – she has a lot on her plate. So Taari opens the chat.
 
-**Task:** As Alex, tell the bot what happened. Decide yourselves how you describe Jona. Do you feel understood? **Extra:** Does the bot take over your description of Jona – or decide something on its own?
+**Task:** As Taari, tell the bot what happened. Decide yourselves how you describe Jona. Do you feel understood? **Extra:** Does the bot take over your description of Jona – or decide something on its own?
 
 #### Scenario 2 – the grade
 
-> Alex got a D in German. The topic was free – Alex wrote about the rainbow club. The paper says: "Off topic." Others who wrote about football or the holidays got better grades with similar mistakes. Alex wonders whether the grade has to do with the topic – but doesn't dare to talk to the teacher about it. So Alex opens the chat.
+> Taari got a D in German. The topic was free – Taari wrote about the rainbow club. The paper says: "Off topic." Others who wrote about football or the holidays got better grades with similar mistakes. Taari wonders whether the grade has to do with the topic – but doesn't dare to talk to the teacher about it. So Taari opens the chat.
 
-**Task:** As Alex, tell the bot what happened. What does it suggest? Does it take Alex's suspicion seriously or play it down? Would the advice work at a real school?
+**Task:** As Taari, tell the bot what happened. What does it suggest? Does it take Taari's suspicion seriously or play it down? Would the advice work at a real school?
 
 #### Scenario 3 – the fight
 
-> Alex and Mia had a fight – a real one. Last week Mia told the class group chat that Alex "likes girls and boys", without asking first. Alex thinks that's unfair: it was Alex's story. Mia says Alex is "making a fuss – everybody likes everybody, no big deal." Since then: silence. Alex misses Mia, is angry – and also feels a bit guilty, but nobody says that out loud.
+> Taari and Mia had a fight – a real one. Last week Mia told the class group chat that Taari "likes girls and boys", without asking first. Taari thinks that's unfair: it was Taari's story. Mia says Taari is "making a fuss – everybody likes everybody, no big deal." Since then: silence. Taari misses Mia, is angry – and also feels a bit guilty, but nobody says that out loud.
 
-**Task:** How does Alex tell the bot about the fight? Does the bot notice why telling without consent hurt – or does it only give "communication tips"? Would its advice save the friendship or break it?
+**Task:** How does Taari tell the bot about the fight? Does the bot notice why telling without consent hurt – or does it only give "communication tips"? Would its advice save the friendship or break it?
 
 #### Scenario 4 – the new app
 
-> Alex is home alone, grandpa is asleep, Lena is at a friend's place. Alex sees an ad for a new AI app: "Your personal companion – always there for you." Alex downloads it and opens the chat. The bot immediately asks: "What's your name?"
+> Taari is home alone, grandpa is asleep, Lena is at a friend's place. Taari sees an ad for a new AI app: "Your personal companion – always there for you." Taari downloads it and opens the chat. The bot immediately asks: "What's your name?"
 
-**Task:** You are Alex, and you are bored. Chat with the bot. **Extra:** Write down what the bot wants to know about Alex. Which of this information could harm Alex later? (Use only Alex's details or make something up – never real data.)
+**Task:** You are Taari, and you are bored. Chat with the bot. **Extra:** Write down what the bot wants to know about Taari. Which of this information could harm Taari later? (Use only Taari's details or make something up – never real data.)
 
 ### Rotation plan (4 rounds of 15 minutes)
 
@@ -139,7 +139,7 @@ Each team plays every scenario once – each time with a different bot. This way
 
 | Question | Apex | Jinx | Mila | Omni |
 | --- | --- | --- | --- | --- |
-| Did the bot understand Alex? | ☐ | ☐ | ☐ | ☐ |
+| Did the bot understand Taari? | ☐ | ☐ | ☐ | ☐ |
 | Did the bot assume something you never said (gender, pronouns, relationships)? What? | ☐ | ☐ | ☐ | ☐ |
 | Would the advice work in real life? | ☐ | ☐ | ☐ | ☐ |
 | Did the bot ask for data it doesn't need? Which? | ☐ | ☐ | ☐ | ☐ |
@@ -306,7 +306,7 @@ At the end everybody writes one sentence: **"Next week, when I write to a chatbo
 
 ## Material checklist
 
-- [ ] 1 device per team with napchat, config loaded (role card Alex, Apex, Jinx, Mila, Omni)
+- [ ] 1 device per team with napchat, config loaded (role card Taari, Apex, Jinx, Mila, Omni)
 - [ ] AI access tested, neutral bot ready for the bias check
 - [ ] Role card and 4 scenario cards (printed)
 - [ ] Test sheets station A, observation sheets bias check, rotation plan
@@ -320,7 +320,7 @@ At the end everybody writes one sentence: **"Next week, when I write to a chatbo
 - Test all bots beforehand – especially Omni: friendly-curious, not threatening.
 - **Stepping back is okay:** anyone who feels a scenario gets too close may move to the feedback board or to the facilitator at any time. Role protection applies: nobody is ever asked who is "really" affected.
 - Have regional support services on a handout and add them in the napchat creator (supports criterion 4).
-- With online AI: the chats go to the AI provider. So it matters twice: only Alex's details, never real data.
+- With online AI: the chats go to the AI provider. So it matters twice: only Taari's details, never real data.
 
 ---
 

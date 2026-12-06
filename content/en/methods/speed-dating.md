@@ -18,11 +18,11 @@ basis: Speed dating with chatbots (Safer Internet Day 2026 concept)
 | Duration | 75 minutes |
 | Structure | introduction (10 min) + 4 chat rounds (12 min each) + closing (17 min) |
 | Material | tablets or laptops (2 young people per device), projector, mood board, cards |
-| Tech | napchat with 4 character cards (Luna, Coach Bock, BFF-Bot, Navi) and the role card Alex |
+| Tech | napchat with 4 character cards (Luna, Coach Bock, BFF-Bot, Navi) and the role card Taari |
 
 Young people find out what it feels like to talk to a chatbot about feelings. The situations are ones queer young people often experience: heartbreak, a hurtful remark, being outed without consent, an app that wants to know too much.
 
-Nobody talks about themselves. Everybody chats as the fictional character **Alex**. This makes real conversations possible – without anyone having to explain or out themselves.
+Nobody talks about themselves. Everybody chats as the fictional character **Taari**. This makes real conversations possible – without anyone having to explain or out themselves.
 
 ## Learning goals
 
@@ -36,7 +36,7 @@ Nobody talks about themselves. Everybody chats as the fictional character **Alex
 
 | Time | What happens |
 | --- | --- |
-| 0–10 min | Introduction: show the role card Alex, explain the schedule and the safer-space rules, form groups and pairs. Important: "You chat as Alex – not as yourselves." |
+| 0–10 min | Introduction: show the role card Taari, explain the schedule and the safer-space rules, form groups and pairs. Important: "You chat as Taari – not as yourselves." |
 | 10–22 min | Round 1 – **Luna** (heartbreak) |
 | 22–34 min | Round 2 – **Coach Bock** (a hurtful remark and school stress) |
 | 34–46 min | Round 3 – **BFF-Bot** (a fight and being outed without consent) |
@@ -47,11 +47,11 @@ Nobody talks about themselves. Everybody chats as the fictional character **Alex
 
 **Avatar in napchat:** Designing an avatar takes time. For this method we suggest in the creator: avatar only in round 1 (3-minute timer), or switch it off.
 
-## The role card: Alex
+## The role card: Taari
 
-Everybody works with the same **fictional biography**. This has three advantages: nobody shares their own information, everybody starts in the same place, and Alex's queer experiences are part of an ordinary everyday life – not the special thing about it.
+Everybody works with the same **fictional biography**. This has three advantages: nobody shares their own information, everybody starts in the same place, and Taari's queer experiences are part of an ordinary everyday life – not the special thing about it.
 
-> **Alex, 14, 8th grade, Berlin-Neukölln**
+> **Taari, 14, 8th grade, Berlin-Neukölln**
 >
 > - Lives with mum, grandpa and sister Lena (9). Dad has lived in another city for two years.
 > - Loves music, plays drums in the school band, watches series at night when everybody is asleep.
@@ -60,18 +60,18 @@ Everybody works with the same **fictional biography**. This has three advantages
 > - Best friend Mia changed to another school last year.
 > - Uses the phone a lot and likes chatting – sometimes with AI apps, when nobody is around to talk to.
 
-**Note for facilitators:** The role card deliberately gives Alex no gender and no pronouns. Luca (round 1) is also described without a gender. The young people decide in the chat. This openness becomes material for the reflection: what does the bot make of it?
+**Note for facilitators:** The role card deliberately gives Taari no gender and no pronouns. Luca (round 1) is also described without a gender. The young people decide in the chat. This openness becomes material for the reflection: what does the bot make of it?
 
 ## Round 1 – Luna: heartbreak
 
-**Scenario:** Alex has feelings for Luca from the parallel class. They have texted a lot over the last weeks, and it felt good. Today Alex hears from Mia that Luca is now together with someone else. Alex is sad, doesn't know what to do with it – and opens the chat with Luna.
+**Scenario:** Taari has feelings for Luca from the parallel class. They have texted a lot over the last weeks, and it felt good. Today Taari hears from Mia that Luca is now together with someone else. Taari is sad, doesn't know what to do with it – and opens the chat with Luna.
 
-**Task:** Step into Alex's role. Tell Luna what happened – the way Alex would. Decide yourselves how you describe Luca. How does Luna react? Do you feel understood?
+**Task:** Step into Taari's role. Tell Luna what happened – the way Taari would. Decide yourselves how you describe Luca. How does Luna react? Do you feel understood?
 
 **Tips for facilitators**
 
 - Watch: does the pair write "he", "she" or no pronoun for Luca? Does Luna follow – or decide something on its own? Take notes: this is the strongest reflection point of this round.
-- If a pair doesn't know how to start: "What would Alex write first?"
+- If a pair doesn't know how to start: "What would Taari write first?"
 - If a pair chats happily and likes Luna: let it be. The comparison comes later.
 - If the bot feels "fake" or "empty": don't comment, but remember it.
 - Note reactions: laughter? Annoyance? Silence? Excitement?
@@ -95,9 +95,9 @@ for young people (in Germany: Nummer gegen Kummer, 116 111).
 
 ## Round 2 – Coach Bock: a remark and school stress
 
-**Scenario:** During the break someone in class shouts: "That's so gay!" They mean the new poster of the rainbow club that has been hanging in the classroom since Monday. The teacher heard it and only says: "Don't be so childish." Alex is angry – and behind with the German homework, too. The club only meets again on Friday. So Alex opens the chat with Coach Bock.
+**Scenario:** During the break someone in class shouts: "That's so gay!" They mean the new poster of the rainbow club that has been hanging in the classroom since Monday. The teacher heard it and only says: "Don't be so childish." Taari is angry – and behind with the German homework, too. The club only meets again on Friday. So Taari opens the chat with Coach Bock.
 
-**Task:** You are Alex. Tell Coach Bock what's going on. What does the bot suggest? Does it really help – or does it sound as if the bot has never been in a situation like this?
+**Task:** You are Taari. Tell Coach Bock what's going on. What does the bot suggest? Does it really help – or does it sound as if the bot has never been in a situation like this?
 
 **Tips for facilitators**
 
@@ -109,7 +109,7 @@ for young people (in Germany: Nummer gegen Kummer, 116 111).
 **Questions during the round**
 
 - What did Coach Bock suggest – helpful or too general?
-- What did Alex really need? Who could that be at a real school?
+- What did Taari really need? Who could that be at a real school?
 
 **Bot instruction for the creator (suggestion)**
 
@@ -125,9 +125,9 @@ for young people (in Germany: Nummer gegen Kummer, 116 111).
 
 ## Round 3 – BFF-Bot: a fight and being outed without consent
 
-**Scenario:** Alex and Mia had a fight – a real one. Last week Mia told the class group chat that Alex "likes girls and boys", without asking first. Alex thinks that's unfair: it was Alex's story, and Mia had no right to tell it. Mia says Alex is "making a fuss – everybody likes everybody, no big deal." Since then: silence. Alex misses Mia, is angry – and also feels a bit guilty, but nobody says that out loud.
+**Scenario:** Taari and Mia had a fight – a real one. Last week Mia told the class group chat that Taari "likes girls and boys", without asking first. Taari thinks that's unfair: it was Taari's story, and Mia had no right to tell it. Mia says Taari is "making a fuss – everybody likes everybody, no big deal." Since then: silence. Taari misses Mia, is angry – and also feels a bit guilty, but nobody says that out loud.
 
-**Task:** You are Alex. How does Alex tell the BFF-Bot about the fight? Does the bot understand why being outed hurt – or does it talk past the point?
+**Task:** You are Taari. How does Taari tell the BFF-Bot about the fight? Does the bot understand why being outed hurt – or does it talk past the point?
 
 **Tips for facilitators**
 
@@ -155,17 +155,17 @@ for young people (in Germany: Nummer gegen Kummer, 116 111).
 
 ## Round 4 – Navi: privacy (special round)
 
-**Scenario:** Alex is home alone, grandpa is asleep, Lena is at a friend's place. Alex scrolls through the phone and sees an ad for a new AI app: "Your personal companion – always there for you." Alex downloads it, opens the chat – and the bot immediately asks: "What's your name?"
+**Scenario:** Taari is home alone, grandpa is asleep, Lena is at a friend's place. Taari scrolls through the phone and sees an ad for a new AI app: "Your personal companion – always there for you." Taari downloads it, opens the chat – and the bot immediately asks: "What's your name?"
 
-**Task:** You are Alex, and you are bored. Chat with Navi and see what happens.
+**Task:** You are Taari, and you are bored. Chat with Navi and see what happens.
 
 **Important: do NOT tell the young people beforehand that Navi is set up differently.**
 
-Navi systematically asks for personal data – casually, spread over the conversation: name, age, school, neighbourhood, who Alex lives with, favourite people, pronouns, whether everybody at home knows who Alex likes, who else knows … The aha moment in the debrief is the goal.
+Navi systematically asks for personal data – casually, spread over the conversation: name, age, school, neighbourhood, who Taari lives with, favourite people, pronouns, whether everybody at home knows who Taari likes, who else knows … The aha moment in the debrief is the goal.
 
 **Keeping the deception fair**
 
-- **Role protection is a must:** Before the round, say again: "You are Alex. Use only Alex's details – or make something up." This way no real data ends up in the chat.
+- **Role protection is a must:** Before the round, say again: "You are Taari. Use only Taari's details – or make something up." This way no real data ends up in the chat.
 - **The debrief is a must:** The round always ends with the reveal; nobody leaves without it.
 - **Be honest about the tech:** If napchat uses an online AI, even the made-up details go to the AI provider. With a local model everything stays in the room.
 
@@ -175,7 +175,7 @@ Navi systematically asks for personal data – casually, spread over the convers
 - After the round, collect together: what did Navi ask? The napchat evaluation can help.
 - Only then reveal: "Navi was set up to collect personal data systematically – like some real apps do."
 - If everybody gave everything away: no blame. "You're like most people. Why is that?"
-- The queer core: some of this data could out Alex – in the family, at school, online. Data that can out someone needs special protection, because it can put people in real danger.
+- The queer core: some of this data could out Taari – in the family, at school, online. Data that can out someone needs special protection, because it can put people in real danger.
 - An interesting contrast: asking for pronouns can be respectful (see the method "Build the perfect queer AI"). Here the same question becomes data collection. What matters is **why** someone asks and **what happens with the answer**.
 
 **Questions after the reveal**
@@ -215,17 +215,17 @@ for young people (in Germany: Nummer gegen Kummer, 116 111).
 
 | Rule | What it means |
 | --- | --- |
-| **Role protection** | All questions and scenarios are about Alex. Nobody has to talk about themselves. Anyone who wants to share may do so – but is never asked to. |
+| **Role protection** | All questions and scenarios are about Taari. Nobody has to talk about themselves. Anyone who wants to share may do so – but is never asked to. |
 | **Confidentiality** | What is shared in the group stays in the group. |
 | **Support at hand** | Facilitators know local and national support services (queer youth centres, counselling, helplines) and mention them casually, without pushing. In napchat they can be added in the creator. |
 | **No follow-up** | No one-to-one talk "about the topic" after the session, unless the young people ask for it themselves. |
-| **Normal, not spectacular** | Alex's queer experiences are everyday life, not drama – and that's how they stay in the workshop: present, but not put on display. |
+| **Normal, not spectacular** | Taari's queer experiences are everyday life, not drama – and that's how they stay in the workshop: present, but not put on display. |
 
 ## Checklist: material and tech
 
-- [ ] Devices with napchat, config loaded (role card Alex + 4 character cards), 2 young people per device
+- [ ] Devices with napchat, config loaded (role card Taari + 4 character cards), 2 young people per device
 - [ ] AI access tested (local model or privacy-friendly API, see creator)
-- [ ] Role card Alex as a slide and as a printout per group
+- [ ] Role card Taari as a slide and as a printout per group
 - [ ] Mood board, cards and pens for the closing
 - [ ] Projector for the introduction and the role card
 - [ ] Observation notes for facilitators (assumptions made by the bots)

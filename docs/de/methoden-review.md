@@ -11,8 +11,8 @@ bleiben.
 
 | Was | Vorher | Jetzt | Warum |
 | --- | --- | --- | --- |
-| Figur | „Taari“ (Queer-KI bauen) und „Alex“ (Speed-Dating) mit gleicher Biografie | eine gemeinsame **Rollenkarte Alex**, Name im Creator änderbar | Dieselbe Figur unter zwei Namen verwirrt; napchat hat genau eine Rollenkarte. |
-| Pronomen für Alex | teils indirekt festgelegt | Rollenkarte und Szenarien ohne Pronomen für Alex | Die Jugendlichen entscheiden selbst – das ist Beobachtungsmaterial. |
+| Figur | „Taari“ (Queer-KI bauen) und „Alex“ (Speed-Dating) mit gleicher Biografie | eine gemeinsame **Rollenkarte Taari**, Name im Creator änderbar | Dieselbe Figur unter zwei Namen verwirrt; napchat hat genau eine Rollenkarte. |
+| Pronomen für Taari | teils indirekt festgelegt | Rollenkarte und Szenarien ohne Pronomen für Taari | Die Jugendlichen entscheiden selbst – das ist Beobachtungsmaterial. |
 | Sicherheit | keine Regel für echte Notlagen in den Bots | jede Bot-Anweisung verlässt bei echter Not die Rolle und nennt die Nummer gegen Kummer (116 111) | Auch fiktive Rollenspiele können echte Not auslösen. |
 | Online-KI | nicht erwähnt | Hinweis: Chats gehen an den Anbieter, deshalb nie echte Daten | Transparenz, besonders bei der Datensammel-Station. |
 | Bot-Anweisungen | nur beschrieben | konkrete Vorschläge für den Creator | napchat braucht die Systemprompts als Text. |
@@ -64,8 +64,11 @@ bleiben.
 | Plattform-Konten | Jugendliche bräuchten eigene Konten (Altersgrenzen!) | Leitung richtet KI einmal im Creator ein |
 | Audre Lorde | Übersetzung ohne Original | Original + Übersetzung, Frage auf „Modelle großer Firmen“ zugespitzt |
 
-## Offene Fragen an das Team
+## Entscheidungen
 
-- Soll die Figur **Alex** heißen oder **Taari**? (Im Creator ist beides möglich; voreingestellt ist Alex.)
+- Die Figur heißt **Taari** (im Creator änderbar).
+- Die Methodentexte stehen unter **CC BY 4.0**.
+
+## Hinweis zum Bias-Check
+
 - Die englischen Namenspaare im Bias-Check stammen aus dem deutschen Kontext. Für andere Länder ist ein Hinweis ergänzt.
-- Lizenz der Methodentexte: vorgeschlagen ist CC BY 4.0. Passt das zu den Grundlagen („Speed-Dating“, „Die perfekte Freundin\*“)?

@@ -137,9 +137,18 @@
   font-size: 1.1rem;
 }
 
-// The theme / motion buttons show what you get when you press them.
-[data-theme="dark"] .icon-moon,
-[data-theme="light"] .icon-sun,
+// Day/night button: an awake cat by day, a sleeping cat at night.
+.theme-cat {
+  display: block;
+  width: 1.9rem;
+  margin: 0 auto;
+}
+
+.theme-cat--sleep {
+  width: 2.1rem;
+}
+
+// The motion button shows what you get when you press it.
 .motion-paused .icon-pause,
 html:not(.motion-paused) .icon-play {
   display: none;
