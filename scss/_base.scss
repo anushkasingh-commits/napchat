@@ -1,0 +1,73 @@
+// ---------------------------------------------------------------
+// Base: page defaults, readable text, focus that is always visible.
+// ---------------------------------------------------------------
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  // 100% keeps the user's own font size setting (WCAG 1.4.4)
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: calc(var(--space) * 2) var(--space) calc(var(--space) * 3);
+
+  &:focus {
+    outline: none;
+  }
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+// WCAG 2.4.7 / 2.4.11: a strong focus ring with a halo, on every theme
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--focus-halo);
+  border-radius: 4px;
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+// Day things are hidden at night and the other way round.
+// display:none also removes them from keyboard and screen readers.
+[data-theme="dark"] .day-only,
+[data-theme="light"] .night-only {
+  display: none !important;
+}

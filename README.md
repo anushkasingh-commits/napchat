@@ -1,0 +1,92 @@
+# napc*h*at
+
+> 🌐 **English** · [Deutsch](README.de.md)
+
+**Playful workshops about chatbots, bias and diversity.**
+napchat is a free media education tool. Young people chat with
+chatbots as a fictional character, design cat avatars, write the rules
+for their own bots – and find out whose view of the world AI repeats.
+With a focus on diversity and queer-friendly perspectives.
+
+- 🐱 runs in the browser, **tracks nothing**, works offline
+- 🌍 English and German, all texts as Markdown
+- ♿ built for **WCAG 2.2 AA** from the start
+- 🔒 privacy-friendly AI: local models first (Ollama, LM Studio …),
+  EU providers like Mistral AI as an option
+- 📦 export and import of every workshop setup
+
+## Status: round 1
+
+| Part | Status |
+| --- | --- |
+| Start page, day/night look, meadow cats, sky with jellyfish | ✅ ready |
+| Three ready-made methods (reviewed and corrected) | ✅ ready |
+| Pages: about, privacy, accessibility, credits | ✅ ready |
+| Creator (role card, 4 character cards, settings, export) | 🔜 round 2 |
+| "Try it now": adjust cards and look | 🔜 round 2 |
+| Avatar builder (move, design, emotions) | 🔜 round 3 |
+| Chat (local model / API / copy & paste) | 🔜 round 3 |
+| Evaluation and A4 PDF (with group name) | 🔜 round 4 |
+
+## Try it
+
+On GitHub Pages: *address follows once the repository is public.*
+
+Locally (no internet needed):
+
+```bash
+python3 tools/serve.py
+```
+
+Then open <http://localhost:8000>. Tablets in the same network can open
+`http://<this-computer>:8000`.
+
+## How it is built
+
+Plain HTML, CSS and JavaScript – no framework, no build step needed to
+run it. Details: [docs/en/architecture.md](docs/en/architecture.md).
+
+```text
+index.html          the one page
+content/en|de/      all texts (Markdown): ui.md, methods/, pages/
+js/                 one function per file, grouped by topic
+scss/  → css/       styles (css/main.css is built and committed)
+tools/              Python helpers: serve, build CSS, checks
+docs/en|de/         architecture, method review, accessibility
+```
+
+## Develop
+
+```bash
+pip install libsass             # once, for the SCSS build
+python3 tools/build_css.py      # SCSS → css/main.css
+python3 tools/check_lines.py    # max. 80 characters per line
+python3 tools/check_i18n.py     # all languages complete
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the house rules.
+
+## Methods
+
+1. **Speed dating with chatbots** – 75 min, grades 7–10
+2. **The queer-sensitive AI** – 45–90 min, age 10+, based on the game
+   idea "Menschliche KI" by Daniel Aberl (JFF)
+3. **Build the perfect queer AI** – 4.5 h workshop day
+
+What we changed compared to the drafts and why:
+[docs/en/method-review.md](docs/en/method-review.md).
+
+## Legal, privacy, ethics
+
+napchat is part of the [jellyqda](https://github.com/thedivingshellyfish/jellyqda)
+family and shares its
+[imprint](https://thedivingshellyfish.github.io/jellyqda/impressum/) and
+[AI & ethics](https://thedivingshellyfish.github.io/jellyqda/ethics/)
+pages. napchat's own privacy page explains what is stored on the device.
+
+## Licence
+
+Code: [MIT](LICENSE). Texts and drawings: CC BY 4.0, unless stated
+otherwise. Cat style inspired by
+[musfirarusdi_ on Pixabay](https://pixabay.com/users/musfirarusdi_-28087559/);
+all drawings are napchat's own SVG code.

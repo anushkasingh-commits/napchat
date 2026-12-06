@@ -1,0 +1,57 @@
+// ---------------------------------------------------------------
+// Footer and page layouts.
+// ---------------------------------------------------------------
+
+.site-footer {
+  background: var(--meadow);
+  color: var(--text);
+}
+
+.footer-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0.5rem var(--space) 1.5rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  list-style: none;
+
+  a {
+    color: var(--text);
+    font-weight: 600;
+  }
+}
+
+.footer-note {
+  margin: 0;
+  font-size: 0.95rem;
+
+  a { color: var(--text); }
+}
+
+.footer-jelly::before {
+  content: "· ";
+}
+
+// A method: side bar (info, contents) and text
+.method-layout {
+  display: grid;
+  gap: 2rem;
+
+  @media (min-width: 60rem) {
+    grid-template-columns: 17rem 1fr;
+    align-items: start;
+  }
+}
+
+.method-side {
+  @media (min-width: 60rem) {
+    position: sticky;
+    top: 1rem;
+  }
+}

@@ -1,0 +1,17 @@
+// ---------------------------------------------------------------
+// Motion control (WCAG 2.2.2 and 2.3.3).
+// The pause button adds .motion-paused to <html>; then every
+// decorative animation stands still. The trick bubbles still show.
+// ---------------------------------------------------------------
+
+.motion-paused *,
+.motion-paused *::before,
+.motion-paused *::after {
+  animation-play-state: paused !important;
+}
+
+// Clicked tricks are short and started by the person, but with
+// paused motion we keep them still as well, only the bubble appears.
+.motion-paused .cat-btn .cat-body {
+  animation: none !important;
+}

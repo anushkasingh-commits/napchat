@@ -1,0 +1,38 @@
+import { t } from "../i18n/t.js";
+import { announce } from "../util/announce.js";
+import { randomItem } from "../util/randomItem.js";
+import { drawCat } from "../cat/drawCat.js";
+
+/** Little tricks the cats know during the day. */
+const DAY_ACTIONS = ["jump", "spin", "meow", "wiggle", "wave"];
+
+/**
+ * Let a meadow cat do a little trick when someone clicks it.
+ *
+ * Day cats jump, spin, meow, wiggle or wave. Night cats blink once,
+ * say "mrrp?" and fall asleep again. Screen readers hear what happens.
+ *
+ * @param {HTMLButtonElement} button - the clicked cat button
+ */
+export function catAction(button) {
+  if (button.classList.contains("is-busy")) return;
+  const night = button.dataset.night === "true";
+  const action = night ? "blink" : randomItem(DAY_ACTIONS);
+  const body = button.querySelector(".cat-body");
+  const bubble = button.querySelector(".cat-bubble");
+  const before = body.innerHTML;
+  if (action === "wave" || action === "blink") {
+    const pose = action === "wave" ? "wave" : "sit";
+    body.innerHTML = drawCat({ pose, mood: "open" });
+  }
+  bubble.textContent = t(`cat.say.${action}`);
+  button.classList.add("is-busy", `act-${action}`);
+  announce(t("cat.did", {
+    name: button.dataset.cat, action: t(`cat.act.${action}`),
+  }));
+  window.setTimeout(() => {
+    button.classList.remove("is-busy", `act-${action}`);
+    bubble.textContent = "";
+    if (action === "wave" || action === "blink") body.innerHTML = before;
+  }, 1600);
+}

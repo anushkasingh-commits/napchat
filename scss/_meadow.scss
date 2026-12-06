@@ -1,0 +1,135 @@
+// ---------------------------------------------------------------
+// Footer meadow with walking (day) and sleeping (night) cats.
+// ---------------------------------------------------------------
+
+.meadow {
+  position: relative;
+  height: 9rem;
+  background:
+    radial-gradient(ellipse 60% 70% at 20% 100%, var(--meadow-dark) 60%,
+      transparent 61%),
+    radial-gradient(ellipse 70% 80% at 85% 100%, var(--meadow-dark) 60%,
+      transparent 61%),
+    linear-gradient(transparent 45%, var(--meadow) 45%);
+}
+
+.meadow-cats {
+  position: absolute;
+  inset: 0;
+}
+
+.walker,
+.sleeper {
+  position: absolute;
+  bottom: 0.6rem;
+}
+
+.walker {
+  animation: walk var(--dur) linear infinite alternate;
+}
+
+@keyframes walk {
+  from { left: 1%; }
+  to { left: calc(99% - 4.5rem); }
+}
+
+.walker .cat-body {
+  animation: waddle 0.9s ease-in-out infinite;
+}
+
+@keyframes waddle {
+  0%, 100% { transform: rotate(-3deg) translateY(0); }
+  50% { transform: rotate(3deg) translateY(-3px); }
+}
+
+.cat-btn {
+  position: relative;
+  display: block;
+  width: 4.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 1rem;
+}
+
+.sleeper .cat-btn {
+  width: 5.5rem;
+}
+
+.cat-body {
+  display: block;
+  transform-origin: bottom center;
+}
+
+// Speech bubble for "meow!" and friends
+.cat-bubble:not(:empty) {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.15rem 0.55rem;
+  background: var(--card);
+  color: var(--text);
+  border: 2px solid var(--line);
+  border-radius: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+// Tricks (only when animations are on, see _motion.scss)
+.act-jump .cat-body { animation: jump 0.8s ease-out 2; }
+.act-spin .cat-body { animation: spin 1s ease-in-out; }
+.act-wiggle .cat-body { animation: wiggle 0.3s ease-in-out 5; }
+.act-blink .cat-body { animation: stretch 1.2s ease-in-out; }
+
+@keyframes jump {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-1.6rem) scaleY(1.05); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0); }
+  50% { transform: rotate(8deg); }
+}
+
+@keyframes stretch {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08, 0.94); }
+}
+
+// Night: sleeping cats, "zzz" and a cuddle heart
+.cat-zzz {
+  position: absolute;
+  top: -0.6rem;
+  right: 0.2rem;
+  color: var(--muted);
+  font-weight: 700;
+  animation: float-z 4s ease-in-out infinite;
+
+  i { font-size: 0.8em; font-style: normal; }
+  b { font-size: 0.6em; }
+}
+
+.sleeper:has(.is-busy) .cat-zzz {
+  visibility: hidden;
+}
+
+@keyframes float-z {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(-0.4rem); opacity: 1; }
+}
+
+.cuddle-heart {
+  position: absolute;
+  bottom: 4.6rem;
+  left: calc(48% + 0.5rem);
+  color: var(--accent-2);
+  font-size: 1.2rem;
+  animation: float-z 3s ease-in-out infinite;
+}

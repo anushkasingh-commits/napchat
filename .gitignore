@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and systems
+.DS_Store
+.idea/
+.vscode/
+
+# Never commit keys or local configs with keys
+*.key
+.env
+local-config*.json

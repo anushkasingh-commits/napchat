@@ -1,0 +1,74 @@
+// ---------------------------------------------------------------
+// Design tokens: all colours and sizes as CSS variables.
+// Light = day, dark = night. Every text/background pair is checked
+// for contrast (WCAG 1.4.3 / 1.4.11), see docs/en/accessibility.md.
+// ---------------------------------------------------------------
+
+:root {
+  // Text and surfaces
+  --bg: #fffdf7;          // warm paper
+  --text: #1f1b2e;        // 16.5:1 on --bg
+  --muted: #4d4760;       // 8.6:1 on --bg
+  --card: #ffffff;
+  --border: #ddd3ee;
+  --accent: #5b34b8;      // violet, 7.9:1 on --bg
+  --on-accent: #ffffff;   // text on accent buttons, 8:1
+  --accent-2: #c2336f;    // pink "h" in the logo, 5.2:1
+  --chip-bg: #efe8ff;
+  --chip-text: #3b2a75;   // 9.9:1
+  --focus: #1f1b2e;
+  --focus-halo: #ffffff;
+
+  // Scenery
+  --sky-top: #bfe3ff;
+  --sky-bottom: #eef8ff;
+  --cloud: #ffffff;
+  --meadow: #a8db8f;
+  --meadow-dark: #7cc06a;
+  --flower: #f4a7b9;
+
+  // Cat colours (fur classes can override --fur and --fur-shade)
+  --fur: #fff6df;
+  --fur-shade: #ece2c8;
+  --line: #1e1b24;
+  --ear: #f2a7b5;
+  --blush: #f7c1c8;
+  --nose: #e0869a;
+
+  // Jellyfish
+  --jelly: #c9b6ff;
+  --jelly-line: #6a4fc4;
+
+  // Sizes
+  --radius: 1rem;
+  --radius-small: 0.6rem;
+  --space: 1rem;
+  --max: 72rem;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu,
+    "Noto Sans", sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #121428;
+  --text: #f3f0ff;        // 16.2:1
+  --muted: #c9c3e6;       // 10.8:1
+  --card: #1c1f3a;
+  --border: #33375e;
+  --accent: #c7b3ff;      // 9.8:1
+  --on-accent: #121428;
+  --accent-2: #ff9cc6;
+  --chip-bg: #2a2d55;
+  --chip-text: #e6ddff;
+  --focus: #ffe58a;
+  --focus-halo: #121428;
+
+  --sky-top: #070a22;
+  --sky-bottom: #1e2350;
+  --meadow: #1f3b33;
+  --meadow-dark: #16302a;
+  --flower: #6d5aa8;
+
+  --line: #0d0b12;
+  --jelly: #b9f3ff;
+  --jelly-line: #7fe0e6;
+}

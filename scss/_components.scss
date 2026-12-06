@@ -1,0 +1,200 @@
+// ---------------------------------------------------------------
+// Components: buttons, cards, chips, steps, notes.
+// ---------------------------------------------------------------
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--accent);
+}
+
+.button--small {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.hero {
+  padding: 1rem 0 1.5rem;
+
+  h1 {
+    max-width: 22ch;
+    margin: 0 0 0.75rem;
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+}
+
+.lead {
+  max-width: 60ch;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.cards,
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card,
+.step {
+  position: relative;
+  padding: 1.25rem;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+
+  h3 { margin-top: 0; }
+}
+
+// The whole card is clickable, but the link stays the real target.
+.method-card {
+  h3 a {
+    color: var(--text);
+    text-decoration: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius);
+    }
+  }
+
+  &:hover {
+    border-color: var(--accent);
+  }
+
+  &:focus-within {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  h3 a:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+}
+
+.card-more {
+  margin-bottom: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.step-nr {
+  display: inline-grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  font-weight: 800;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0;
+}
+
+.chip {
+  display: flex;
+  gap: 0.3rem;
+  padding: 0.2rem 0.7rem;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border-radius: 999px;
+  font-size: 0.9rem;
+
+  dt { font-weight: 700; }
+  dt::after { content: ":"; }
+  dd { margin: 0; }
+}
+
+.promise {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border-radius: var(--radius);
+
+  a { color: var(--chip-text); font-weight: 700; }
+}
+
+.promise-list {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1.2rem;
+}
+
+.note {
+  padding: 0.75rem 1rem;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-small);
+}
+
+.crumb {
+  margin-top: 0;
+}
+
+.toc {
+  margin: 1rem 0;
+
+  ol {
+    padding-left: 1.2rem;
+  }
+}
+
+.toc-title {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.side-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.not-found {
+  text-align: center;
+}
+
+.not-found-cat {
+  width: 9rem;
+  margin: 1rem auto 0;
+}

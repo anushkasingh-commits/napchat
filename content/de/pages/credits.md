@@ -1,0 +1,22 @@
+---
+title: Credits & Lizenz
+---
+
+# Credits & Lizenz
+
+## Lizenz
+
+- **Code** (HTML, CSS/SCSS, JavaScript, Python): [MIT-Lizenz](https://github.com/thedivingshellyfish/napchat/blob/main/LICENSE), wie bei [jellyqda](https://github.com/thedivingshellyfish/jellyqda/blob/main/LICENSE).
+- **Texte und Zeichnungen** (Ordner content, Katzen- und Quallen-Zeichnungen): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), sofern nicht anders angegeben. Bitte „napchat“ nennen und auf das Projekt verlinken.
+- Die Methoden nennen ihre Grundlagen jeweils am Ende des Textes. Ideen und Texte anderer behalten ihre eigenen Lizenzen.
+
+## Dank und Grundlagen
+
+- **„Menschliche KI“** von Daniel Aberl, JFF Demokratie / Projekt Spielräume – die Spielidee hinter „Die queersensible KI“. Original unter CC BY-ND 4.0: [demokratie.jff.de/methode/menschliche-ki](https://demokratie.jff.de/methode/menschliche-ki/). Unser Text ist eigenständig geschrieben und übernimmt keine Texte des Originals.
+- **„Speed-Dating mit Chatbots“** (Konzept zum Safer Internet Day 2026) und **„Die perfekte Freundin\* selber bauen“** (offenes Angebot, Juni 2026) – Grundgerüste der beiden anderen Methoden.
+- **Katzen-Zeichnungen:** für napchat als SVG-Code gezeichnet. Der runde, gemütliche Stil ist inspiriert von den Katzen-Stickern von [musfirarusdi_ auf Pixabay](https://pixabay.com/users/musfirarusdi_-28087559/). Es ist kein Pixabay-Bild in napchat enthalten.
+- **jellyqda** – Schwesterprojekt, Quelle der rechtlichen Seiten und der leuchtenden Qualle.
+
+## Kein fremder Code
+
+napchat nutzt keine externen Bibliotheken, Schriften oder Dienste. Die Seite verwendet die Schriften, die schon auf deinem Gerät sind.

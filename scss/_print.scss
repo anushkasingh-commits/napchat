@@ -1,0 +1,56 @@
+// ---------------------------------------------------------------
+// Print and "Save as PDF": A4, no decoration, readable colours.
+// ---------------------------------------------------------------
+
+@page {
+  size: A4;
+  margin: 18mm 16mm;
+}
+
+@media print {
+  .site-header .sky,
+  .controls,
+  .main-nav,
+  .meadow,
+  .skip-link,
+  .side-actions,
+  .crumb,
+  .jelly-link {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .site-header {
+    background: none;
+    border-bottom: 2px solid #000000;
+  }
+
+  .method-layout {
+    display: block;
+  }
+
+  .table-wrap {
+    overflow: visible;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  tr,
+  blockquote,
+  pre {
+    break-inside: avoid;
+  }
+
+  // Show where links lead, because paper cannot be clicked.
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+  }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!--
+  napchat – a media education tool about chatbots, diversity and AI.
+  One page: the part after "#" in the address decides what is shown
+  (see js/router/). All texts live in content/<lang>/*.md.
+  No trackers, no external fonts, no external scripts.
+-->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>napchat</title>
+  <meta name="description"
+    content="napchat: playful workshops about chatbots, bias and diversity.
+    Runs in your browser, tracks nothing.">
+  <meta name="theme-color" content="#fffdf7">
+  <!-- Stops browsers from sending our address to other sites. -->
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/app/main.js"></script>
+</head>
+<body>
+  <!-- WCAG 2.4.1: first stop for keyboard users -->
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">
+    Skip to content</a>
+
+  <header class="site-header">
+    <!-- Decoration only: clouds, stars, moon (js/scene/buildSky.js) -->
+    <div id="sky" class="sky" aria-hidden="true"></div>
+
+    <div class="header-inner">
+      <a class="logo" href="#/" aria-label="napchat – home"
+        data-i18n-label="nav.logo">
+        <span aria-hidden="true">napc<span class="logo-h">h</span>at</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main" data-i18n-label="nav.label">
+        <ul>
+          <li><a href="#/" data-i18n="nav.home">Home</a></li>
+          <li><a href="#/methods" data-i18n="nav.methods">Methods</a></li>
+          <li><a href="#/page/creator" data-i18n="nav.creator">Creator</a></li>
+          <li><a href="#/page/about" data-i18n="nav.about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Language"
+          data-i18n-label="lang.label">
+          <button type="button" data-lang="en" lang="en"
+            aria-label="EN – English" aria-pressed="false">EN</button>
+          <button type="button" data-lang="de" lang="de"
+            aria-label="DE – Deutsch" aria-pressed="false">DE</button>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-button"
+          aria-pressed="false" data-i18n-label="theme.toggle"
+          data-i18n-title="theme.toggle" aria-label="Night mode">
+          <span class="icon-sun" aria-hidden="true">☀</span>
+          <span class="icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <button type="button" id="motion-toggle" class="icon-button"
+          aria-pressed="false" data-i18n-label="motion.toggle"
+          data-i18n-title="motion.toggle" aria-label="Pause animations">
+          <span class="icon-pause" aria-hidden="true">❚❚</span>
+          <span class="icon-play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- At night a glowing jellyfish floats here: a link to jellyqda. -->
+    <a class="jelly-link night-only" data-link="jellyqda"
+      href="https://thedivingshellyfish.github.io/jellyqda/"
+      data-i18n-label="sky.jellyLink" data-i18n-title="sky.jellyLink"
+      aria-label="jellyqda – the jellyfish's home project"></a>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p class="note">napchat needs JavaScript. It runs only in your
+        browser and sends nothing anywhere. /
+        napchat braucht JavaScript. Es läuft nur in deinem Browser und
+        sendet nichts.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <!-- The meadow: cats walk by day and sleep at night. -->
+    <div class="meadow">
+      <div id="meadow-cats" class="meadow-cats"></div>
+    </div>
+    <div class="footer-inner">
+      <nav aria-label="Footer" data-i18n-label="footer.label">
+        <ul class="footer-links">
+          <li><a data-link="imprint" href="#" data-i18n="footer.imprint">
+            Imprint</a></li>
+          <li><a href="#/page/privacy" data-i18n="footer.privacy">
+            Privacy</a></li>
+          <li><a data-link="ethics" href="#" data-i18n="footer.ethics">
+            AI &amp; ethics</a></li>
+          <li><a href="#/page/accessibility"
+            data-i18n="footer.accessibility">Accessibility</a></li>
+          <li><a href="#/page/credits" data-i18n="footer.credits">
+            Credits &amp; licence</a></li>
+          <li><a data-link="source" href="#" data-i18n="footer.source">
+            Source code</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">
+        <span data-i18n="footer.note">Made with care. No tracking.</span>
+        <a data-link="jellyqda" href="#" class="footer-jelly"
+          data-i18n="footer.family">Part of the jellyqda family</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Screen readers hear short messages from here (js/util/announce) -->
+  <div id="announcer" class="visually-hidden" aria-live="polite"></div>
+</body>
+</html>

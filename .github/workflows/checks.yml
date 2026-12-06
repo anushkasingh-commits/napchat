@@ -1,0 +1,26 @@
+# Runs the napchat checks on every push and pull request.
+# Pure Python, no extra services. Nothing is deployed here.
+name: checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Line length (max. 80)
+        run: python3 tools/check_lines.py
+      - name: Translations complete
+        run: python3 tools/check_i18n.py
+      - name: CSS is up to date with SCSS
+        run: |
+          pip install libsass
+          python3 tools/build_css.py
+          git diff --exit-code css/main.css

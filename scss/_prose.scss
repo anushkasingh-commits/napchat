@@ -1,0 +1,82 @@
+// ---------------------------------------------------------------
+// Long texts rendered from Markdown (methods, pages).
+// ---------------------------------------------------------------
+
+.prose {
+  max-width: 48rem;
+
+  h1 {
+    margin-top: 0;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+  }
+
+  h2 {
+    margin-top: 2.5rem;
+    padding-top: 0.5rem;
+    border-top: 2px dashed var(--border);
+  }
+
+  h3 { margin-top: 1.75rem; }
+
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.75rem 1.25rem;
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-left: 6px solid var(--accent-2);
+    border-radius: var(--radius-small);
+
+    > :first-child { margin-top: 0; }
+    > :last-child { margin-bottom: 0; }
+  }
+
+  pre {
+    overflow-x: auto;
+    padding: 1rem;
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: var(--radius-small);
+    white-space: pre-wrap;
+  }
+
+  code {
+    font-size: 0.95em;
+  }
+
+  li.task {
+    list-style: none;
+    margin-left: -1.2rem;
+  }
+
+  hr {
+    border: 0;
+    border-top: 2px dashed var(--border);
+    margin: 2rem 0;
+  }
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+}
+
+th,
+td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--chip-bg);
+  color: var(--chip-text);
+}

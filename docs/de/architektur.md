@@ -1,0 +1,92 @@
+# Aufbau (Architektur)
+
+> 🌐 [English](../en/architecture.md) · **Deutsch**
+
+napchat ist **eine HTML-Seite** mit einfachen JavaScript-Modulen. Kein
+Framework, kein Bundler, kein Servercode. So bleibt es leicht zu lesen,
+leicht auf GitHub Pages zu stellen und läuft auch offline.
+
+## Das große Bild
+
+```text
+index.html ── lädt css/main.css und js/app/main.js
+   │
+   ├── js/app/main.js        Start: Texte → Look → Deko → Seite
+   ├── js/i18n/              Sprachen: ui.md laden, übersetzen, wechseln
+   ├── js/router/            der Teil nach „#“ bestimmt die Seite
+   ├── js/views/             jede Seite ist eine Funktion, die HTML liefert
+   ├── js/markdown/          kleiner, sicherer Markdown-Renderer
+   ├── js/scene/             Himmel (Wolken, Sterne, Qualle), Wiese
+   ├── js/cat/               Katzen-Zeichnungen als SVG, in Teilen
+   ├── js/theme/             Tag/Nacht, Animationen pausieren
+   └── js/util/              kleine Helfer (Speicher, Laden, Ansagen)
+```
+
+## Regeln im Code
+
+- **Eine Funktion pro Datei.** Der Dateiname ist der Funktionsname.
+  Listen mit Einstellungen (z. B. `app/methods.js`) sind ebenfalls je
+  eine Datei.
+- **Höchstens 80 Zeichen pro Zeile**, geprüft mit `tools/check_lines.py`.
+- **Jede Datei beginnt mit einem Kommentar** in einfacher Sprache.
+
+## Seiten und Adressen
+
+| Adresse | zeigt | Funktion |
+| --- | --- | --- |
+| `#/` | Startseite | `views/viewHome.js` |
+| `#/methods` | Startseite, springt zu den Methoden | `views/viewHome.js` |
+| `#/method/<id>` | eine Methode | `views/viewMethod.js` |
+| `#/method/<id>/<abschnitt>` | … und springt zu einem Abschnitt | |
+| `#/page/<id>` | eine Textseite | `views/viewPage.js` |
+
+Nur ids aus `app/methods.js` und `app/pages.js` können geladen werden.
+
+## Texte
+
+- **Oberflächentexte:** `content/<sprache>/ui.md`, je Zeile
+  `- schlüssel: Text`. `t("schlüssel")` liefert den Text in der aktuellen
+  Sprache, sonst Englisch, sonst den Schlüssel.
+- **Lange Texte:** `content/<sprache>/methods/*.md` und `pages/*.md`, mit
+  einem kleinen Infoblock („Front Matter“) oben.
+- Fehlt eine Übersetzung, erscheint der englische Text mit einem Hinweis.
+
+## Sicherheit des Markdown-Renderers
+
+Jeder Text wird zuerst maskiert. Nur wenige Formate werden zu HTML
+(Überschriften, Listen, Tabellen, Zitate, Code, fett, kursiv, Links).
+Links mit anderen Schemata als http, https und mailto (z. B.
+`javascript:`) werden zu `#`. Das ist wichtig für Runde 2, wenn Configs
+importiert werden.
+
+## Deko und Barrierefreiheit
+
+- Himmel und Wiese zeichnet JavaScript. Reine Deko ist `aria-hidden`;
+  die klickbaren Katzen sind echte Buttons mit Namen.
+- Tag- und Nachtversion sind beide in der Seite; CSS versteckt die
+  unpassende (`.day-only`, `.night-only`). Verstecktes ist nicht
+  fokussierbar.
+- `.motion-paused` am `<html>` hält alle Animationen an.
+
+## Styles
+
+`scss/main.scss` bindet kleine Teile ein (`_tokens`, `_header`, …).
+`tools/build_css.py` baut `css/main.css`; die Datei wird eingecheckt,
+damit die Seite ohne Build läuft. Alle Farben sind CSS-Variablen in
+`_tokens.scss`, mit einem dunklen Satz für `[data-theme="dark"]`.
+
+## Speicher
+
+Nur `localStorage`, Schlüssel mit `napchat.` davor (siehe
+Datenschutzseite). Helfer: `util/storageGet.js`, `util/storageSet.js`.
+
+## Nächste Runden (Plan)
+
+- `js/creator/` – Formulare für Rollen- und Charakterkarten,
+  Export/Import (`.json`, Link mit der Config nach `#`, QR-Code),
+  Prüfung gegen ein Schema.
+- `js/avatar/` – Baukasten aus den Teilen in `js/cat/`, Ziehen + Tastatur.
+- `js/chat/` – eine Verbindung im OpenAI-kompatiblen Format (lokal und
+  EU-Anbieter), Copy-&-Paste-Modus, Emotionen über ein Stimmungs-Zeichen.
+- `js/report/` – Auswertung und Drucklayout für A4-PDF.
+- `tools/proxy.py` – optionaler lokaler Proxy, der den API-Schlüssel hält.

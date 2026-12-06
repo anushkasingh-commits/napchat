@@ -1,0 +1,71 @@
+// ---------------------------------------------------------------
+// Cat drawings: all colours via variables, so every fur works.
+// ---------------------------------------------------------------
+
+.cat-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cat-fur,
+.cat-tail {
+  fill: var(--fur);
+}
+
+.cat-tail {
+  fill: var(--fur-shade);
+}
+
+.cat-shade {
+  fill: var(--fur-shade);
+}
+
+.cat-outline {
+  stroke: var(--line);
+  stroke-width: 6;
+  stroke-linejoin: round;
+}
+
+.cat-nofill {
+  fill: none;
+}
+
+.cat-line,
+.cat-whisker {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+
+.cat-whisker {
+  stroke-width: 3;
+}
+
+.cat-chest {
+  fill: none;
+  stroke: var(--fur-shade);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.cat-ear { fill: var(--ear); }
+.cat-blush { fill: var(--blush); opacity: 0.85; }
+.cat-nose { fill: var(--nose); }
+.cat-eye { fill: var(--line); }
+.cat-glint { fill: #ffffff; }
+
+.cat-mouth {
+  fill: none;
+  stroke: var(--nose);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+// Fur colours
+.fur-cream { --fur: #fff6df; --fur-shade: #ece2c8; }
+.fur-grey { --fur: #e4e3ea; --fur-shade: #c9c7d3; }
+.fur-ginger { --fur: #f9cf98; --fur-shade: #e9b06e; }
+.fur-dusk { --fur: #8f86a6; --fur-shade: #746a8e; --blush: #f2a0b8; }
